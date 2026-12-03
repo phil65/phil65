@@ -67,7 +67,7 @@ name = "Agents"
 color = "violet"
 topics = [
   "agents & orchestration",
-  "agent protocols (ACP)",
+  "agent protocols (ACP/MCP)",
   "sandboxed code execution",
   "filesystem abstractions",
   "Rust bindings",
