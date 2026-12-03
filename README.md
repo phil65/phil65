@@ -4,13 +4,17 @@ I build developer tools in Python, and have done UI/UX on many stacks since 2012
 Kodi (160 merged PRs to its C++ core, plus Python add-ons and templated skin markup), Qt desktop
 apps, web, terminal UIs and editor extensions. Today most of it flows into **[agentpool](https://github.com/phil65/agentpool)**,
 an experimental hub that connects AI agents over ACP and MCP.
+Alongside it I'm building **[Contexter](https://contexter.net)**, an AI workspace built on a virtual
+file system: every kind of content, from documents and slides to diagrams, tables, boards and maps,
+lives in a declarative text format (Markdown, Marp, Mermaid, Typst, GeoJSON, JSON), so agents can
+read, search, diff and edit it like code, and every change comes back to you for review.
 These days my AI agents maintain the whole stack: they plan, delegate tasks to other agents, run
 the releases, sweeps, docs and reviews, and I steer.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
-  <img alt="How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents; agent protocols. UI / UX across stacks runs through all of it." src="assets/timeline-light.svg" width="100%">
+  <img alt="How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents and agent protocols; agentic workflows. UI / UX across stacks runs through all of it." src="assets/timeline-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -29,7 +33,7 @@ block-beta
     columns 2
     Zed Toad OpenCode acptui
   end
-  hub["agentpool ★201<br/>agents of every kind<br/>in one YAML file<br/>ACP · MCP · AG-UI"]
+  hub["agentpool ★203<br/>agents of every kind<br/>in one YAML file<br/>ACP · MCP · AG-UI"]
   block:perf["Performance: Rust in Python"]:1
     columns 2
     ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"] frizbee_rs["frizbee-rs"] mermaid_rs["mermaid-rs"]

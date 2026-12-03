@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.13"
-# dependencies = ["mknodes>=4.1"]
+# dependencies = ["mknodes>=5,<6"]
 # ///
 """Build the profile README and its graphics from data/profile.toml.
 
@@ -17,7 +17,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import asyncio
 import json
 import os
 import re
@@ -392,7 +391,7 @@ def build_readme(cfg: dict, mermaid: str) -> str:
     page += mk.MkText(
         "<sub>" + "<br>\n".join(rd["footnote"].strip().splitlines()) + "</sub>"
     )
-    md = asyncio.run(page.to_markdown(flavor="github"))
+    md = page.to_markdown(flavor="github")
     return re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
 
 

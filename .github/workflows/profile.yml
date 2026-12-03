@@ -1,9 +1,9 @@
-# Rebuild README.md and the profile graphics weekly (star counts) and on data / generator changes.
+# Rebuild README.md and the profile graphics daily (star counts) and on data / generator changes.
 # Timeline: drawn by scripts/generate.py. Ecosystem: Mermaid rendered by mmd-viz (npx).
 # README: built with mknodes (PEP 723 dependency of the script, installed by uv).
 name: Profile graphics
 on:
-  schedule: [{cron: "0 6 * * 1"}]
+  schedule: [{cron: "0 6 * * *"}]
   workflow_dispatch:
   push:
     branches: [main]

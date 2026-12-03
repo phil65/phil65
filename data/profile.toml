@@ -67,6 +67,7 @@ name = "Agents"
 color = "violet"
 topics = [
   "agents & orchestration",
+  "agent protocols (ACP)",
   "sandboxed code execution",
   "filesystem abstractions",
   "Rust bindings",
@@ -75,11 +76,12 @@ ui = "full-stack web apps"
 
 [[timeline.period]]
 years = "2026"
-name = "Protocols"
+name = "Workflows"
 color = "cyan"
 topics = [
-  "agent protocols (ACP)",
   "coding-agent backends",
+  "agents porting libraries to other languages",
+  "reverse engineering with agents",
   "animated SVG & demo videos",
 ]
 ui = "terminal UIs"
@@ -162,10 +164,14 @@ I build developer tools in Python, and have done UI/UX on many stacks since 2012
 Kodi (160 merged PRs to its C++ core, plus Python add-ons and templated skin markup), Qt desktop
 apps, web, terminal UIs and editor extensions. Today most of it flows into **[agentpool](https://github.com/phil65/agentpool)**,
 an experimental hub that connects AI agents over ACP and MCP.
+Alongside it I'm building **[Contexter](https://contexter.net)**, an AI workspace built on a virtual
+file system: every kind of content, from documents and slides to diagrams, tables, boards and maps,
+lives in a declarative text format (Markdown, Marp, Mermaid, Typst, GeoJSON, JSON), so agents can
+read, search, diff and edit it like code, and every change comes back to you for review.
 These days my AI agents maintain the whole stack: they plan, delegate tasks to other agents, run
 the releases, sweeps, docs and reviews, and I steer.
 """
-timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents; agent protocols. UI / UX across stacks runs through all of it."
+timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents and agent protocols; agentic workflows. UI / UX across stacks runs through all of it."
 footnote = """
 The timeline is an approximation based on the repositories I maintain today; many older packages were deleted, archived or renamed.
 README built with [mknodes](https://github.com/phil65/mknodes) · ecosystem diagram rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
