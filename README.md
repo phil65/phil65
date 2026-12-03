@@ -4,10 +4,12 @@ I build developer tools in Python, and have done UI/UX on many stacks since 2012
 Kodi (160 merged PRs to its C++ core, plus Python add-ons and templated skin markup), Qt desktop
 apps, web, terminal UIs and editor extensions. Today most of it flows into **[agentpool](https://github.com/phil65/agentpool)**,
 an experimental hub that connects AI agents over ACP and MCP.
+
 Alongside it I'm building **[Contexter](https://contexter.net)**, an AI workspace built on a virtual
 file system: every kind of content, from documents and slides to diagrams, tables, boards and maps,
 lives in a declarative text format (Markdown, Marp, Mermaid, Typst, GeoJSON, JSON), so agents can
 read, search, diff and edit it like code, and every change comes back to you for review.
+
 These days my AI agents maintain the whole stack: they plan, delegate tasks to other agents, run
 the releases, sweeps, docs and reviews, and I steer.
 
