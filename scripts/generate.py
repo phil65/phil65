@@ -398,11 +398,7 @@ def repo_table(
     return mk.MkTable(rows)
 
 
-def build_readme(
-    cfg: dict,
-    diagrams: dict[str, str],
-    repos: list[dict[str, object]],
-) -> str:
+def build_readme(cfg: dict, repos: list[dict[str, object]]) -> str:
     rd = cfg["readme"]
     page = mk.MkPage()
     page += mk.MkHeader(rd["greeting"], level=3)
@@ -410,11 +406,7 @@ def build_readme(
     # raw HTML via MkText: MkHtmlBlock drops its wrapper element in the GitHub flavour
     page += mk.MkText(picture("timeline", rd["timeline_alt"]))
     page += mk.MkText(picture("ecosystem", cfg["ecosystem"]["alt"]))
-    # ```mmd: GitHub highlights it as Mermaid but does not render it as a diagram
-    page += mk.MkDetailsBlock(
-        mk.MkCode(diagrams["ecosystem"].rstrip(), language="mmd"),
-        title="Mermaid source",
-    )
+
     new_cfg = rd["new_projects"]
     new_repos = select_repos(
         repos,
@@ -440,10 +432,6 @@ def build_readme(
 
     page += mk.MkHeader(rd["agentpool_heading"], level=4)
     page += mk.MkText(picture("agentpool", cfg["agentpool"]["alt"]))
-    page += mk.MkDetailsBlock(
-        mk.MkCode(diagrams["agentpool"].rstrip(), language="mmd"),
-        title="Mermaid source",
-    )
 
     page += mk.MkDetailsBlock("![Metrics](/github-metrics.svg)", title="GitHub metrics")
     page += mk.MkText(
@@ -473,7 +461,7 @@ def fetch_repos() -> list[dict[str, object]]:
         if not batch:
             break
         for repo in batch:
-            if repo.get("fork"):
+            if repo.get("fork") or repo["name"] == USER:
                 continue
             out.append(
                 {
@@ -660,17 +648,15 @@ def main() -> None:
         "ecosystem": cfg["ecosystem"],
         "agentpool": resolve_agentpool_cfg(cfg, ap_deps),
     }
-    diagrams: dict[str, str] = {}
     for diagram_name, dcfg in diagram_cfgs.items():
         mermaid = block_mermaid(dcfg, stars)
-        diagrams[diagram_name] = mermaid
         src = ASSETS / f"{diagram_name}.mmd"
         src.write_text(mermaid)
         for theme_name in THEMES:
             out = ASSETS / f"{diagram_name}-{theme_name}.svg"
             render_mermaid(src, out, theme_name, dcfg)
             print(f"{out.name}: {out.stat().st_size / 1024:.1f} KB")
-    (ROOT / "README.md").write_text(build_readme(cfg, diagrams, repos))
+    (ROOT / "README.md").write_text(build_readme(cfg, repos))
     print("README.md")
 
 

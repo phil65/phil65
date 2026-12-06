@@ -102,7 +102,7 @@ edges = []
   id = "apps"
   name = "Agent apps & workspaces"
   color = "cyan"
-  packages = ["agentpool ★{stars:agentpool}", "agentpool-rs", "acptui", "Contexter"]
+  packages = ["agentpool", "agentpool-rs", "acptui", "Contexter"]
 
   [[ecosystem.block]]
   id = "desktop"
@@ -238,7 +238,7 @@ timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data scien
 agentpool_heading = "Inside agentpool"
 footnote = """
 The timeline is an approximation based on the repositories I maintain today; many older packages were deleted, archived or renamed.
-README built with [mknodes](https://github.com/phil65/mknodes) · project tables refreshed daily from GitHub · diagrams rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
+README built with [mknodes](https://github.com/phil65/mknodes) · project tables refreshed daily from GitHub · diagrams rendered from Mermaid ([`ecosystem.mmd`](assets/ecosystem.mmd), [`agentpool.mmd`](assets/agentpool.mmd)) with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
 """
 
   [readme.new_projects]
