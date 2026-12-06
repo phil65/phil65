@@ -1,4 +1,4 @@
-# Rebuild README.md and the profile graphics daily (star counts) and on data / generator changes.
+# Rebuild README.md and the profile graphics daily (star counts, recent projects) and on data / generator changes.
 # Timeline: drawn by scripts/generate.py. Ecosystem: Mermaid rendered by mmd-viz (npx).
 # README: built with mknodes (PEP 723 dependency of the script, installed by uv).
 name: Profile graphics
@@ -25,7 +25,7 @@ jobs:
         run: uv run scripts/generate.py --fetch
       - name: Commit if changed
         run: |
-          git add README.md assets data/stars.json
+          git add README.md assets data
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

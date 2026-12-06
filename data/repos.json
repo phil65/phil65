@@ -1,0 +1,1012 @@
+[
+  {
+    "name": "aclientp",
+    "url": "https://github.com/phil65/aclientp",
+    "description": "Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2026-11-19T01:28:14Z",
+    "pushed_at": "2026-11-28T10:03:34Z",
+    "archived": false
+  },
+  {
+    "name": "acptui",
+    "url": "https://github.com/phil65/acptui",
+    "description": "Terminal UI for AI coding agents, built on ACP v2",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-11-23T14:10:36Z",
+    "pushed_at": "2026-11-28T19:50:56Z",
+    "archived": false
+  },
+  {
+    "name": "agentpool",
+    "url": "https://github.com/phil65/agentpool",
+    "description": "A unified agent orchestration hub that lets you configure and manage multiple AI agents (native, ACP, AGUI, Claude Code) via YAML, and exposes them through standardized protocols (ACP/OpenCode Server).",
+    "language": "Python",
+    "stars": 203,
+    "created_at": "2024-12-05T12:50:17Z",
+    "pushed_at": "2026-12-05T22:47:13Z",
+    "archived": false
+  },
+  {
+    "name": "agentpool-rs",
+    "url": "https://github.com/phil65/agentpool-rs",
+    "description": "Native Rust desktop ACP v2 client built with GPUI Kit",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2026-11-28T02:00:23Z",
+    "pushed_at": "2026-11-30T11:33:59Z",
+    "archived": false
+  },
+  {
+    "name": "anyenv",
+    "url": "https://github.com/phil65/anyenv",
+    "description": "Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2025-03-04T02:29:09Z",
+    "pushed_at": "2026-11-26T18:00:28Z",
+    "archived": false
+  },
+  {
+    "name": "AnyVoice",
+    "url": "https://github.com/phil65/AnyVoice",
+    "description": "Common async interface for streaming text-to-speech providers (OpenAI, Edge TTS) with pluggable audio sinks",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2025-12-24T15:47:24Z",
+    "pushed_at": "2026-11-26T18:01:12Z",
+    "archived": false
+  },
+  {
+    "name": "chatly",
+    "url": "https://github.com/phil65/chatly",
+    "description": "AI chat & Vector DBs",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-04-01T16:18:47Z",
+    "pushed_at": "2026-11-22T16:17:46Z",
+    "archived": true
+  },
+  {
+    "name": "clapshim",
+    "url": "https://github.com/phil65/clapshim",
+    "description": "Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)",
+    "language": "Rust",
+    "stars": 0,
+    "created_at": "2026-12-06T14:19:21Z",
+    "pushed_at": "2026-12-06T14:41:21Z",
+    "archived": false
+  },
+  {
+    "name": "clinspector",
+    "url": "https://github.com/phil65/clinspector",
+    "description": "Introspect Python CLI apps (Typer, Click, Cleo, Cappa, Cyclopts, argparse) into structured data",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2024-11-15T22:32:31Z",
+    "pushed_at": "2026-12-06T14:40:57Z",
+    "archived": false
+  },
+  {
+    "name": "codexed",
+    "url": "https://github.com/phil65/codexed",
+    "description": "Async, typed Python client for the OpenAI Codex app-server JSON-RPC protocol",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2026-03-15T02:01:52Z",
+    "pushed_at": "2026-12-01T13:12:40Z",
+    "archived": false
+  },
+  {
+    "name": "context.extendedinfo.dialog",
+    "url": "https://github.com/phil65/context.extendedinfo.dialog",
+    "description": "ExtendedInfo Script - Open Dialog",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2015-03-15T22:36:24Z",
+    "pushed_at": "2017-10-30T08:00:50Z",
+    "archived": false
+  },
+  {
+    "name": "context.extendedinfo.ratemedia",
+    "url": "https://github.com/phil65/context.extendedinfo.ratemedia",
+    "description": "Rate media on TMDB from context menu",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2015-04-22T23:22:12Z",
+    "pushed_at": "2017-10-10T03:38:30Z",
+    "archived": false
+  },
+  {
+    "name": "context.maps.browser.concerts",
+    "url": "https://github.com/phil65/context.maps.browser.concerts",
+    "description": "Context menu add-on to display map containing all tour dates from selected actor.",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2015-05-31T00:59:20Z",
+    "pushed_at": "2015-05-31T01:17:03Z",
+    "archived": false
+  },
+  {
+    "name": "context.maps.browser.map",
+    "url": "https://github.com/phil65/context.maps.browser.map",
+    "description": "Kodi ContextMenu Add-On: Show location on map",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2015-05-16T00:12:04Z",
+    "pushed_at": "2017-11-01T23:25:27Z",
+    "archived": false
+  },
+  {
+    "name": "contexter-skills",
+    "url": "https://github.com/phil65/contexter-skills",
+    "description": "Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG)",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-11-28T03:08:03Z",
+    "pushed_at": "2026-12-06T05:51:59Z",
+    "archived": false
+  },
+  {
+    "name": "copier-phil65",
+    "url": "https://github.com/phil65/copier-phil65",
+    "description": "Copier template for my own projects",
+    "language": "Jinja",
+    "stars": 1,
+    "created_at": "2024-11-04T08:54:22Z",
+    "pushed_at": "2026-11-26T22:05:35Z",
+    "archived": false
+  },
+  {
+    "name": "copier-reflex",
+    "url": "https://github.com/phil65/copier-reflex",
+    "description": "Starter template for Reflex apps",
+    "language": "",
+    "stars": 0,
+    "created_at": "2025-07-26T10:31:12Z",
+    "pushed_at": "2025-07-26T10:31:12Z",
+    "archived": false
+  },
+  {
+    "name": "cutepandas",
+    "url": "https://github.com/phil65/cutepandas",
+    "description": "Qt item models, delegates and widgets for dataframes (pandas, polars, pyarrow)",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2022-11-11T19:50:17Z",
+    "pushed_at": "2026-11-26T13:45:12Z",
+    "archived": false
+  },
+  {
+    "name": "datacook",
+    "url": "https://github.com/phil65/datacook",
+    "description": "Qt desktop tool for pandas data analysis that records every transformation as replayable Python code",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2026-11-26T15:05:42Z",
+    "pushed_at": "2026-12-05T21:59:21Z",
+    "archived": false
+  },
+  {
+    "name": "datacook_sklearn_plugin",
+    "url": "https://github.com/phil65/datacook_sklearn_plugin",
+    "description": "",
+    "language": "",
+    "stars": 0,
+    "created_at": "2019-04-20T04:32:27Z",
+    "pushed_at": "2019-04-20T04:32:28Z",
+    "archived": false
+  },
+  {
+    "name": "demoreel",
+    "url": "https://github.com/phil65/demoreel",
+    "description": "Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen",
+    "language": "TypeScript",
+    "stars": 2,
+    "created_at": "2026-11-22T18:34:41Z",
+    "pushed_at": "2026-12-02T16:43:55Z",
+    "archived": false
+  },
+  {
+    "name": "depkit",
+    "url": "https://github.com/phil65/depkit",
+    "description": "Tools to manage (uv) environemnts programmatically.",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2024-11-30T10:57:21Z",
+    "pushed_at": "2026-11-22T16:17:43Z",
+    "archived": true
+  },
+  {
+    "name": "docler",
+    "url": "https://github.com/phil65/docler",
+    "description": "Unified async interface to OCR and document-AI services for converting documents to markdown",
+    "language": "Python",
+    "stars": 5,
+    "created_at": "2025-03-08T14:11:47Z",
+    "pushed_at": "2026-12-01T19:54:15Z",
+    "archived": false
+  },
+  {
+    "name": "docler-rs",
+    "url": "https://github.com/phil65/docler-rs",
+    "description": "Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API",
+    "language": "Rust",
+    "stars": 0,
+    "created_at": "2026-12-02T20:27:58Z",
+    "pushed_at": "2026-12-04T00:10:42Z",
+    "archived": false
+  },
+  {
+    "name": "epregistry",
+    "url": "https://github.com/phil65/epregistry",
+    "description": "Cached, generically typed registries for Python entry points, plus package/distribution name mapping",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2024-11-09T15:51:53Z",
+    "pushed_at": "2026-11-26T18:00:16Z",
+    "archived": false
+  },
+  {
+    "name": "evented",
+    "url": "https://github.com/phil65/evented",
+    "description": "Async event sources (file watching, webhooks, email, cron) with typed pydantic events and an event manager",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2025-10-14T01:11:27Z",
+    "pushed_at": "2026-11-26T18:01:11Z",
+    "archived": false
+  },
+  {
+    "name": "exxec",
+    "url": "https://github.com/phil65/exxec",
+    "description": "Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2025-12-11T07:45:40Z",
+    "pushed_at": "2026-12-02T16:50:39Z",
+    "archived": false
+  },
+  {
+    "name": "formcad",
+    "url": "https://github.com/phil65/formcad",
+    "description": "WebAssembly + TypeScript B-Rep CAD engine powered by solidcore",
+    "language": "TypeScript",
+    "stars": 0,
+    "created_at": "2026-12-06T12:45:36Z",
+    "pushed_at": "2026-12-06T14:36:16Z",
+    "archived": false
+  },
+  {
+    "name": "framesheet",
+    "url": "https://github.com/phil65/framesheet",
+    "description": "Frame-accurate contact sheets and motion maps for animated SVG and HTML, for humans and AI agents",
+    "language": "TypeScript",
+    "stars": 0,
+    "created_at": "2026-11-22T15:13:59Z",
+    "pushed_at": "2026-11-26T13:35:34Z",
+    "archived": false
+  },
+  {
+    "name": "frizbee-rs",
+    "url": "https://github.com/phil65/frizbee-rs",
+    "description": "Python bindings for frizbee, a fast SIMD fuzzy matcher",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-02-23T19:51:07Z",
+    "pushed_at": "2026-11-17T08:11:45Z",
+    "archived": true
+  },
+  {
+    "name": "fsspec-httpx",
+    "url": "https://github.com/phil65/fsspec-httpx",
+    "description": "httpx-based fsspec http implementation",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-02-18T09:06:00Z",
+    "pushed_at": "2025-03-16T02:22:47Z",
+    "archived": true
+  },
+  {
+    "name": "fsspec-notion",
+    "url": "https://github.com/phil65/fsspec-notion",
+    "description": "Moved into upathtools (upathtools.filesystems: notion_fs). No longer maintained.",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2024-11-08T11:11:37Z",
+    "pushed_at": "2026-11-22T09:59:04Z",
+    "archived": true
+  },
+  {
+    "name": "githarbor",
+    "url": "https://github.com/phil65/githarbor",
+    "description": "[ARCHIVED] Superseded by githarbor-rs (https://github.com/phil65/githarbor-rs)",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2024-11-13T00:36:06Z",
+    "pushed_at": "2026-12-06T13:48:04Z",
+    "archived": true
+  },
+  {
+    "name": "githarbor-rs",
+    "url": "https://github.com/phil65/githarbor-rs",
+    "description": "Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2026-12-06T04:10:48Z",
+    "pushed_at": "2026-12-06T05:08:55Z",
+    "archived": false
+  },
+  {
+    "name": "ibadatfile",
+    "url": "https://github.com/phil65/ibadatfile",
+    "description": "Read iba PDA .dat measurement files into numpy arrays and pandas DataFrames",
+    "language": "Python",
+    "stars": 27,
+    "created_at": "2019-01-06T14:12:37Z",
+    "pushed_at": "2026-11-26T15:50:49Z",
+    "archived": false
+  },
+  {
+    "name": "jinjarope",
+    "url": "https://github.com/phil65/jinjarope",
+    "description": "Jinja2 utilities, loaders & fsspec integration",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2023-11-03T15:31:02Z",
+    "pushed_at": "2026-11-28T02:37:19Z",
+    "archived": false
+  },
+  {
+    "name": "klipper_config",
+    "url": "https://github.com/phil65/klipper_config",
+    "description": "Klipper configuration",
+    "language": "",
+    "stars": 2,
+    "created_at": "2021-11-06T10:10:58Z",
+    "pushed_at": "2022-02-22T16:01:44Z",
+    "archived": false
+  },
+  {
+    "name": "KodiDevKit",
+    "url": "https://github.com/phil65/KodiDevKit",
+    "description": "ST3 plugin to help with Kodi skinning / scripting (IDE-like)",
+    "language": "Python",
+    "stars": 11,
+    "created_at": "2016-04-28T19:46:06Z",
+    "pushed_at": "2023-01-16T16:01:53Z",
+    "archived": false
+  },
+  {
+    "name": "LLMling",
+    "url": "https://github.com/phil65/LLMling",
+    "description": "Declarative YAML-defined resources, prompts and tools for LLM applications and MCP servers",
+    "language": "Python",
+    "stars": 19,
+    "created_at": "2024-11-04T12:30:51Z",
+    "pushed_at": "2026-11-26T15:51:04Z",
+    "archived": false
+  },
+  {
+    "name": "LLMling-models",
+    "url": "https://github.com/phil65/LLMling-models",
+    "description": "Extra pydantic-ai models, providers and toolsets (human-in-the-loop, model routing, Claude Code, code mode) for AgentPool",
+    "language": "Python",
+    "stars": 7,
+    "created_at": "2024-12-16T20:28:41Z",
+    "pushed_at": "2026-12-03T15:18:59Z",
+    "archived": true
+  },
+  {
+    "name": "mcp-server-llmling",
+    "url": "https://github.com/phil65/mcp-server-llmling",
+    "description": "MCP (Model Context Protocol) server for resources, prompts and tools defined in LLMling YAML configs",
+    "language": "Python",
+    "stars": 5,
+    "created_at": "2024-12-05T10:10:16Z",
+    "pushed_at": "2026-11-26T15:51:42Z",
+    "archived": false
+  },
+  {
+    "name": "mermaid-rs",
+    "url": "https://github.com/phil65/mermaid-rs",
+    "description": "Python bindings for mermaid-rs-renderer - render Mermaid diagrams to SVG",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-01-29T16:17:20Z",
+    "pushed_at": "2026-02-17T07:05:34Z",
+    "archived": true
+  },
+  {
+    "name": "mkconvert",
+    "url": "https://github.com/phil65/mkconvert",
+    "description": "One API for Python and Rust Markdown parsers with common options, plus HTML-to-Markdown conversion",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-05-09T06:38:37Z",
+    "pushed_at": "2026-11-30T12:10:43Z",
+    "archived": false
+  },
+  {
+    "name": "mkdocs-mknodes",
+    "url": "https://github.com/phil65/mkdocs-mknodes",
+    "description": "A MkDocs plugin for MkNodes.",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2023-09-30T05:19:25Z",
+    "pushed_at": "2026-11-25T04:15:53Z",
+    "archived": true
+  },
+  {
+    "name": "mkdown",
+    "url": "https://github.com/phil65/mkdown",
+    "description": "Markdown extensions",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2024-11-12T04:10:02Z",
+    "pushed_at": "2026-11-23T07:45:12Z",
+    "archived": true
+  },
+  {
+    "name": "mknodes",
+    "url": "https://github.com/phil65/mknodes",
+    "description": "Build Markdown documentation in Python from composable, project-aware nodes",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2023-07-14T22:20:02Z",
+    "pushed_at": "2026-12-06T14:00:53Z",
+    "archived": false
+  },
+  {
+    "name": "mmd-viz",
+    "url": "https://github.com/phil65/mmd-viz",
+    "description": "Turn Mermaid diagrams into sleek, zero-JS animated SVGs (powered by Pele)",
+    "language": "TypeScript",
+    "stars": 0,
+    "created_at": "2026-11-22T10:15:42Z",
+    "pushed_at": "2026-11-25T09:20:21Z",
+    "archived": false
+  },
+  {
+    "name": "nox.additional.themes",
+    "url": "https://github.com/phil65/nox.additional.themes",
+    "description": "Additional themes for Aeon Nox",
+    "language": "",
+    "stars": 2,
+    "created_at": "2013-01-18T02:11:48Z",
+    "pushed_at": "2013-01-18T02:19:43Z",
+    "archived": false
+  },
+  {
+    "name": "ollama-github-action",
+    "url": "https://github.com/phil65/ollama-github-action",
+    "description": "GitHub Action to set up and run a Ollama server",
+    "language": "Shell",
+    "stars": 2,
+    "created_at": "2024-11-07T17:16:06Z",
+    "pushed_at": "2024-12-19T22:46:03Z",
+    "archived": true
+  },
+  {
+    "name": "pandastools",
+    "url": "https://github.com/phil65/pandastools",
+    "description": "Pandas helper functions",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2020-06-01T05:07:31Z",
+    "pushed_at": "2023-04-03T22:53:02Z",
+    "archived": false
+  },
+  {
+    "name": "phil65",
+    "url": "https://github.com/phil65/phil65",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2024-11-08T14:22:15Z",
+    "pushed_at": "2026-12-06T12:13:54Z",
+    "archived": false
+  },
+  {
+    "name": "phil65.github.io",
+    "url": "https://github.com/phil65/phil65.github.io",
+    "description": "User website for phil65",
+    "language": "",
+    "stars": 0,
+    "created_at": "2023-10-26T13:05:33Z",
+    "pushed_at": "2023-10-26T13:05:33Z",
+    "archived": false
+  },
+  {
+    "name": "pi-agent-sdk",
+    "url": "https://github.com/phil65/pi-agent-sdk",
+    "description": "Unofficial async Python client for the pi coding agent's RPC mode",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-11-30T14:13:16Z",
+    "pushed_at": "2026-11-30T17:22:58Z",
+    "archived": false
+  },
+  {
+    "name": "plugin.image.cyanidehappiness",
+    "url": "https://github.com/phil65/plugin.image.cyanidehappiness",
+    "description": "Cyanide & Happiness image add-on for Kodi",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2016-02-16T18:34:10Z",
+    "pushed_at": "2018-03-13T13:53:31Z",
+    "archived": false
+  },
+  {
+    "name": "plugin.image.xkcd",
+    "url": "https://github.com/phil65/plugin.image.xkcd",
+    "description": "XKCD webcomics image addon for Kodi",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2016-02-15T07:27:01Z",
+    "pushed_at": "2018-03-13T14:33:19Z",
+    "archived": false
+  },
+  {
+    "name": "plugin.program.autocompletion",
+    "url": "https://github.com/phil65/plugin.program.autocompletion",
+    "description": "Plugin to provide autocompletion for the virtual keyboard (needs skin support)",
+    "language": "Python",
+    "stars": 12,
+    "created_at": "2016-01-02T20:55:33Z",
+    "pushed_at": "2022-12-18T23:30:15Z",
+    "archived": false
+  },
+  {
+    "name": "plugin.program.video.node.editor",
+    "url": "https://github.com/phil65/plugin.program.video.node.editor",
+    "description": "Video node editor for Kodi",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2014-12-13T04:49:06Z",
+    "pushed_at": "2015-04-10T09:23:44Z",
+    "archived": false
+  },
+  {
+    "name": "PrettyQt",
+    "url": "https://github.com/phil65/PrettyQt",
+    "description": "Pythonic layer on top of PyQt6 / PySide6, with extra widgets, models and tooling",
+    "language": "Python",
+    "stars": 38,
+    "created_at": "2019-03-24T18:10:21Z",
+    "pushed_at": "2026-11-28T10:33:07Z",
+    "archived": false
+  },
+  {
+    "name": "promptantic",
+    "url": "https://github.com/phil65/promptantic",
+    "description": "Terminal forms for JSON Schemas and Python types (Textual or prompt-toolkit)",
+    "language": "Python",
+    "stars": 5,
+    "created_at": "2024-12-09T23:13:29Z",
+    "pushed_at": "2026-11-26T18:01:01Z",
+    "archived": false
+  },
+  {
+    "name": "prompts",
+    "url": "https://github.com/phil65/prompts",
+    "description": "Prompts",
+    "language": "",
+    "stars": 0,
+    "created_at": "2025-04-30T14:07:30Z",
+    "pushed_at": "2025-12-01T19:25:53Z",
+    "archived": false
+  },
+  {
+    "name": "py2openai",
+    "url": "https://github.com/phil65/py2openai",
+    "description": "Create OpenAI schemas from Python functions",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2024-11-18T21:48:58Z",
+    "pushed_at": "2025-10-08T21:39:56Z",
+    "archived": true
+  },
+  {
+    "name": "Pycons",
+    "url": "https://github.com/phil65/Pycons",
+    "description": "Icon utilities: icon fonts (Font Awesome, Material Design & more), Iconify API, favicons and file-type icons",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2025-03-01T09:48:29Z",
+    "pushed_at": "2026-11-26T15:52:25Z",
+    "archived": false
+  },
+  {
+    "name": "pyt3client",
+    "url": "https://github.com/phil65/pyt3client",
+    "description": "Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2026-11-22T05:36:48Z",
+    "pushed_at": "2026-12-06T00:54:09Z",
+    "archived": false
+  },
+  {
+    "name": "Reflexions",
+    "url": "https://github.com/phil65/Reflexions",
+    "description": "Reflex widgets / helpers",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2025-04-12T22:25:21Z",
+    "pushed_at": "2025-10-03T20:37:19Z",
+    "archived": true
+  },
+  {
+    "name": "repobatch",
+    "url": "https://github.com/phil65/repobatch",
+    "description": "Retired: batch operations across many repos (no longer maintained)",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2025-10-04T03:18:22Z",
+    "pushed_at": "2026-11-22T02:30:18Z",
+    "archived": true
+  },
+  {
+    "name": "repoinfo",
+    "url": "https://github.com/phil65/repoinfo",
+    "description": "Get information about python project repositories",
+    "language": "",
+    "stars": 1,
+    "created_at": "2024-10-25T18:32:28Z",
+    "pushed_at": "2024-10-25T18:32:29Z",
+    "archived": false
+  },
+  {
+    "name": "reposcape",
+    "url": "https://github.com/phil65/reposcape",
+    "description": "Create repository maps consumable by LLMs",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2024-12-02T09:07:46Z",
+    "pushed_at": "2026-11-23T12:56:23Z",
+    "archived": true
+  },
+  {
+    "name": "schemez",
+    "url": "https://github.com/phil65/schemez",
+    "description": "Pydantic toolkit for function schemas, JSON Schema to model conversion, tool code generation and config models",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2025-04-24T08:46:54Z",
+    "pushed_at": "2026-12-03T16:24:59Z",
+    "archived": false
+  },
+  {
+    "name": "screensaver.qlock",
+    "url": "https://github.com/phil65/screensaver.qlock",
+    "description": "Screensaver add-on based on qlock",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2013-01-16T00:13:26Z",
+    "pushed_at": "2016-11-01T02:41:32Z",
+    "archived": false
+  },
+  {
+    "name": "script.dailymotion.browser",
+    "url": "https://github.com/phil65/script.dailymotion.browser",
+    "description": "DailyMotion Script for Kodi",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2016-05-19T22:55:11Z",
+    "pushed_at": "2016-12-14T17:51:27Z",
+    "archived": false
+  },
+  {
+    "name": "script.extendedinfo",
+    "url": "https://github.com/phil65/script.extendedinfo",
+    "description": "script.extendedinfo",
+    "language": "Python",
+    "stars": 58,
+    "created_at": "2013-03-25T06:57:29Z",
+    "pushed_at": "2020-07-09T06:56:08Z",
+    "archived": false
+  },
+  {
+    "name": "script.globalsearch",
+    "url": "https://github.com/phil65/script.globalsearch",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2015-06-08T01:18:47Z",
+    "pushed_at": "2015-06-08T13:31:39Z",
+    "archived": false
+  },
+  {
+    "name": "script.home",
+    "url": "https://github.com/phil65/script.home",
+    "description": "Script for Home Window",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2014-09-16T00:23:50Z",
+    "pushed_at": "2015-07-13T04:23:59Z",
+    "archived": false
+  },
+  {
+    "name": "script.image.resource.select",
+    "url": "https://github.com/phil65/script.image.resource.select",
+    "description": "script for skins to let users select an image resource addon",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2016-03-02T02:04:26Z",
+    "pushed_at": "2016-03-02T02:23:47Z",
+    "archived": false
+  },
+  {
+    "name": "script.libraryeditor",
+    "url": "https://github.com/phil65/script.libraryeditor",
+    "description": "script.libraryeditor",
+    "language": "Python",
+    "stars": 10,
+    "created_at": "2013-03-09T14:15:37Z",
+    "pushed_at": "2013-03-18T15:43:18Z",
+    "archived": false
+  },
+  {
+    "name": "script.maps.browser",
+    "url": "https://github.com/phil65/script.maps.browser",
+    "description": "Maps Browser Script for Kodi",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2014-08-24T04:05:25Z",
+    "pushed_at": "2018-03-24T11:25:41Z",
+    "archived": false
+  },
+  {
+    "name": "script.module.actionhandler",
+    "url": "https://github.com/phil65/script.module.actionhandler",
+    "description": "ActionHandler helper module for WindowXML work (Decorator factory)",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2015-11-06T08:48:30Z",
+    "pushed_at": "2016-08-05T17:26:47Z",
+    "archived": false
+  },
+  {
+    "name": "script.module.autocompletion",
+    "url": "https://github.com/phil65/script.module.autocompletion",
+    "description": "Library module providing some autocompletion functionality",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2016-01-02T21:00:52Z",
+    "pushed_at": "2022-11-22T15:40:31Z",
+    "archived": false
+  },
+  {
+    "name": "script.module.kodi65",
+    "url": "https://github.com/phil65/script.module.kodi65",
+    "description": "Helper module for Kodi development",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2016-04-08T05:14:45Z",
+    "pushed_at": "2018-03-29T12:41:40Z",
+    "archived": false
+  },
+  {
+    "name": "script.module.t9.search",
+    "url": "https://github.com/phil65/script.module.t9.search",
+    "description": "Kodi addon module: T9 search dialog including AutoCompletion",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2015-12-14T03:03:58Z",
+    "pushed_at": "2018-03-13T00:36:01Z",
+    "archived": false
+  },
+  {
+    "name": "script.nox.extras.downloader",
+    "url": "https://github.com/phil65/script.nox.extras.downloader",
+    "description": "Extras Downloader for Aeon Nox",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2013-01-14T15:18:09Z",
+    "pushed_at": "2014-09-23T15:03:43Z",
+    "archived": false
+  },
+  {
+    "name": "script.skin.info.service",
+    "url": "https://github.com/phil65/script.skin.info.service",
+    "description": "Script used by skins to show extended media info.",
+    "language": "Python",
+    "stars": 8,
+    "created_at": "2014-08-28T23:55:13Z",
+    "pushed_at": "2023-04-20T00:39:38Z",
+    "archived": false
+  },
+  {
+    "name": "script.toolbox",
+    "url": "https://github.com/phil65/script.toolbox",
+    "description": "Some advanced functions for skinners",
+    "language": "Python",
+    "stars": 18,
+    "created_at": "2014-11-07T22:22:21Z",
+    "pushed_at": "2016-04-09T00:01:05Z",
+    "archived": false
+  },
+  {
+    "name": "script.tvshow.nextaired",
+    "url": "https://github.com/phil65/script.tvshow.nextaired",
+    "description": "script.tvshow.nextaired",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2013-03-05T01:59:29Z",
+    "pushed_at": "2013-03-24T19:18:51Z",
+    "archived": false
+  },
+  {
+    "name": "script.youtube.browser",
+    "url": "https://github.com/phil65/script.youtube.browser",
+    "description": "Kodi Addon: Browse Youtube with an optimized interface for searching and filtering videos, playlists and channels. Needs ExtendedInfo script 3.0.",
+    "language": "Python",
+    "stars": 10,
+    "created_at": "2015-06-22T14:45:37Z",
+    "pushed_at": "2015-07-17T15:49:55Z",
+    "archived": false
+  },
+  {
+    "name": "Searchly",
+    "url": "https://github.com/phil65/Searchly",
+    "description": "Unified async clients for web and news search APIs, built for AI agents",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2025-03-20T02:57:12Z",
+    "pushed_at": "2026-11-26T18:01:04Z",
+    "archived": false
+  },
+  {
+    "name": "service.backgroundmusic",
+    "url": "https://github.com/phil65/service.backgroundmusic",
+    "description": "Background Music Service Add-On for XBMC",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2014-09-01T04:18:12Z",
+    "pushed_at": "2014-09-01T06:01:32Z",
+    "archived": false
+  },
+  {
+    "name": "skin.estuary",
+    "url": "https://github.com/phil65/skin.estuary",
+    "description": "Public repository for the Kodi default skin \"Estuary\"",
+    "language": "Batchfile",
+    "stars": 33,
+    "created_at": "2016-08-31T23:02:07Z",
+    "pushed_at": "2019-05-17T16:36:55Z",
+    "archived": false
+  },
+  {
+    "name": "slashed",
+    "url": "https://github.com/phil65/slashed",
+    "description": "Async slash commands with typed arguments and autocompletion for Textual and prompt_toolkit",
+    "language": "Python",
+    "stars": 2,
+    "created_at": "2024-12-20T14:55:07Z",
+    "pushed_at": "2026-11-26T18:00:41Z",
+    "archived": false
+  },
+  {
+    "name": "streambricks",
+    "url": "https://github.com/phil65/streambricks",
+    "description": "Streamlit widgets and helpers: auto-generated forms for Pydantic models, typed session state and login helpers",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-03-18T08:47:00Z",
+    "pushed_at": "2026-11-26T21:56:38Z",
+    "archived": false
+  },
+  {
+    "name": "sublime-search",
+    "url": "https://github.com/phil65/sublime-search",
+    "description": "Fast Rust-powered fuzzy matching, fuzzy search-and-replace and locationless diff application for Python",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2025-03-02T17:12:46Z",
+    "pushed_at": "2026-11-26T18:40:55Z",
+    "archived": false
+  },
+  {
+    "name": "SublimeKodi",
+    "url": "https://github.com/phil65/SublimeKodi",
+    "description": "ST3 plugin to help with Kodi skinning / scripting (IDE-like)",
+    "language": "Python",
+    "stars": 13,
+    "created_at": "2015-03-18T17:44:47Z",
+    "pushed_at": "2016-08-30T18:28:23Z",
+    "archived": false
+  },
+  {
+    "name": "textualicious",
+    "url": "https://github.com/phil65/textualicious",
+    "description": "Textual widgets and integrations",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-02-04T03:07:45Z",
+    "pushed_at": "2026-11-23T22:12:56Z",
+    "archived": true
+  },
+  {
+    "name": "tokonomics",
+    "url": "https://github.com/phil65/tokonomics",
+    "description": "Calculate LLM usage costs from token counts and discover models and pricing across providers",
+    "language": "Python",
+    "stars": 6,
+    "created_at": "2024-12-20T01:44:06Z",
+    "pushed_at": "2026-11-26T18:00:12Z",
+    "archived": false
+  },
+  {
+    "name": "toolreg",
+    "url": "https://github.com/phil65/toolreg",
+    "description": "A tool registry.",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2024-11-05T00:28:15Z",
+    "pushed_at": "2026-11-23T07:43:45Z",
+    "archived": true
+  },
+  {
+    "name": "ToPrompt",
+    "url": "https://github.com/phil65/ToPrompt",
+    "description": "Convert python objects to LLM-friendly descriptions",
+    "language": "Python",
+    "stars": 3,
+    "created_at": "2025-01-08T14:43:42Z",
+    "pushed_at": "2026-11-26T22:57:15Z",
+    "archived": false
+  },
+  {
+    "name": "typico",
+    "url": "https://github.com/phil65/typico",
+    "description": "Type abstractions & utilities",
+    "language": "Python",
+    "stars": 1,
+    "created_at": "2025-04-01T00:18:32Z",
+    "pushed_at": "2026-11-22T16:22:36Z",
+    "archived": true
+  },
+  {
+    "name": "upathtools",
+    "url": "https://github.com/phil65/upathtools",
+    "description": "Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2025-02-15T19:00:16Z",
+    "pushed_at": "2026-11-28T10:29:08Z",
+    "archived": false
+  },
+  {
+    "name": "xmlconvertgui",
+    "url": "https://github.com/phil65/xmlconvertgui",
+    "description": "Tool to convert XBMC skin xmls to other resolutions.",
+    "language": "Visual Basic",
+    "stars": 10,
+    "created_at": "2012-03-19T20:42:16Z",
+    "pushed_at": "2015-03-24T00:10:41Z",
+    "archived": false
+  },
+  {
+    "name": "yamling",
+    "url": "https://github.com/phil65/yamling",
+    "description": "Enhanced YAML loading and dumping",
+    "language": "Python",
+    "stars": 4,
+    "created_at": "2024-11-04T04:14:17Z",
+    "pushed_at": "2026-11-26T22:59:38Z",
+    "archived": false
+  },
+  {
+    "name": "zed-pypackage-context",
+    "url": "https://github.com/phil65/zed-pypackage-context",
+    "description": "Zed extension providing slash commands for adding Python package contents to the context",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2024-10-14T23:01:55Z",
+    "pushed_at": "2024-10-21T02:41:36Z",
+    "archived": true
+  }
+]

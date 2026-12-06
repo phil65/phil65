@@ -6,7 +6,7 @@
 
 Usage:
     uv run scripts/generate.py            # README.md, assets/*.svg, assets/ecosystem.mmd
-    uv run scripts/generate.py --fetch    # refresh data/stars.json from the GitHub API first
+    uv run scripts/generate.py --fetch    # refresh data/repos.json from the GitHub API first
 
 - timeline-{dark,light}.svg: drawn here (zero-JS: CSS keyframes + SMIL, system fonts).
 - ecosystem.mmd: a Mermaid block-beta diagram written here, rendered to
@@ -30,7 +30,7 @@ import mknodes as mk
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "profile.toml"
-STARS = ROOT / "data" / "stars.json"
+REPOS = ROOT / "data" / "repos.json"
 ASSETS = ROOT / "assets"
 USER = "phil65"
 
@@ -366,7 +366,36 @@ def picture(name: str, alt: str) -> str:
     )
 
 
-def build_readme(cfg: dict, mermaid: str) -> str:
+def select_repos(
+    repos: list[dict[str, object]],
+    *,
+    sort_by: str,
+    limit: int,
+    exclude: set[str],
+) -> list[dict[str, object]]:
+    candidates = [
+        r for r in repos if not r.get("archived") and str(r["name"]) not in exclude
+    ]
+    candidates.sort(key=lambda r: str(r[sort_by]), reverse=True)
+    return candidates[:limit]
+
+
+def repo_table(
+    repos: list[dict[str, object]], *, date_field: str, date_label: str
+) -> mk.MkTable:
+    rows = [
+        {
+            "Project": f"[{r['name']}]({r['url']})",
+            "Language": str(r.get("language") or ""),
+            "What it is": str(r.get("description") or "").replace("|", "\\|"),
+            date_label: str(r[date_field])[:10],
+        }
+        for r in repos
+    ]
+    return mk.MkTable(rows)
+
+
+def build_readme(cfg: dict, mermaid: str, repos: list[dict[str, object]]) -> str:
     rd = cfg["readme"]
     page = mk.MkPage()
     page += mk.MkHeader(rd["greeting"], level=3)
@@ -378,15 +407,29 @@ def build_readme(cfg: dict, mermaid: str) -> str:
     page += mk.MkDetailsBlock(
         mk.MkCode(mermaid.rstrip(), language="mmd"), title="Mermaid source"
     )
-    page += mk.MkHeader("Featured", level=4)
-    rows = [
-        {
-            "Project": " · ".join(f"[{n}]({u})" for n, u in f["links"]),
-            "What it is": f["what"],
-        }
-        for f in rd["featured"]
-    ]
-    page += mk.MkTable(rows)
+    new_cfg = rd["new_projects"]
+    new_repos = select_repos(
+        repos,
+        sort_by="created_at",
+        limit=new_cfg["limit"],
+        exclude=set(new_cfg.get("exclude", [])),
+    )
+    page += mk.MkHeader(new_cfg["title"], level=4)
+    page += repo_table(new_repos, date_field="created_at", date_label="Created")
+
+    recent_cfg = rd["recent_projects"]
+    recent_exclude = set(recent_cfg.get("exclude", []))
+    if recent_cfg.get("exclude_new", True):
+        recent_exclude.update(str(r["name"]) for r in new_repos)
+    recent_repos = select_repos(
+        repos,
+        sort_by="pushed_at",
+        limit=recent_cfg["limit"],
+        exclude=recent_exclude,
+    )
+    page += mk.MkHeader(recent_cfg["title"], level=4)
+    page += repo_table(recent_repos, date_field="pushed_at", date_label="Updated")
+
     page += mk.MkDetailsBlock("![Metrics](/github-metrics.svg)", title="GitHub metrics")
     page += mk.MkText(
         "<sub>" + "<br>\n".join(rd["footnote"].strip().splitlines()) + "</sub>"
@@ -398,9 +441,9 @@ def build_readme(cfg: dict, mermaid: str) -> str:
 # --- main --------------------------------------------------------------------------------
 
 
-def fetch_stars() -> dict[str, int]:
-    """All public source repos of USER with their star counts (GITHUB_TOKEN optional)."""
-    out: dict[str, int] = {}
+def fetch_repos() -> list[dict[str, object]]:
+    """All public source repos of USER from the GitHub API (GITHUB_TOKEN optional)."""
+    out: list[dict[str, object]] = []
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "profile-generator",
@@ -414,20 +457,35 @@ def fetch_stars() -> dict[str, int]:
             batch = json.load(r)
         if not batch:
             break
-        out.update({r["name"]: r["stargazers_count"] for r in batch if not r["fork"]})
+        for repo in batch:
+            if repo.get("fork"):
+                continue
+            out.append(
+                {
+                    "name": repo["name"],
+                    "url": repo["html_url"],
+                    "description": (repo.get("description") or "").strip(),
+                    "language": repo.get("language") or "",
+                    "stars": repo["stargazers_count"],
+                    "created_at": repo["created_at"],
+                    "pushed_at": repo["pushed_at"],
+                    "archived": bool(repo.get("archived")),
+                }
+            )
         page += 1
-    return {k: v for k, v in sorted(out.items()) if v > 0}
+    return sorted(out, key=lambda r: str(r["name"]).lower())
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument(
-        "--fetch", action="store_true", help="refresh data/stars.json first"
+        "--fetch", action="store_true", help="refresh data/repos.json first"
     )
     args = ap.parse_args()
     if args.fetch:
-        STARS.write_text(json.dumps(fetch_stars(), indent=2) + "\n")
-    stars = json.loads(STARS.read_text())
+        REPOS.write_text(json.dumps(fetch_repos(), indent=2) + "\n")
+    repos = json.loads(REPOS.read_text())
+    stars = {str(r["name"]): int(r["stars"]) for r in repos}
     cfg = tomllib.loads(DATA.read_text())
     ASSETS.mkdir(exist_ok=True)
     for name, theme in THEMES.items():
@@ -441,7 +499,7 @@ def main() -> None:
         out = ASSETS / f"ecosystem-{name}.svg"
         render_mermaid(src, out, name, cfg["ecosystem"])
         print(f"{out.name}: {out.stat().st_size / 1024:.1f} KB")
-    (ROOT / "README.md").write_text(build_readme(cfg, mermaid))
+    (ROOT / "README.md").write_text(build_readme(cfg, mermaid, repos))
     print("README.md")
 
 

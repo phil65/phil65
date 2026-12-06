@@ -1,8 +1,8 @@
 # Data for the profile README and its graphics. Edit this file, then run:
 #   uv run scripts/generate.py            # README.md, assets/*.svg, assets/ecosystem.mmd
-#   uv run scripts/generate.py --fetch    # refresh data/stars.json from the GitHub API first
+#   uv run scripts/generate.py --fetch    # refresh data/repos.json from the GitHub API first
 #
-# Labels may contain {stars:<repo>}, replaced with the count from data/stars.json.
+# Labels may contain {stars:<repo>}, replaced with the count from data/repos.json.
 
 # Timeline: how the focus shifted, as periods with topics (no package names).
 # `ui` is the period's stop on the "UI / UX across stacks" rail at the bottom.
@@ -84,15 +84,15 @@ topics = [
   "reverse engineering with agents",
   "animated SVG & demo videos",
 ]
-ui = "terminal UIs"
+ui = "terminal UIs, Rust desktop"
 
 # Ecosystem: written as a Mermaid block-beta diagram (assets/ecosystem.mmd), rendered by mmd-viz.
 # Blocks fill a grid of `columns` in order; `span` widens a block, `columns` sets its chip grid.
 # Colours are mmd-viz accents (cyan, indigo, amber, emerald, pink, rose, violet, blue, orange, teal).
 [ecosystem]
 title = "agentpool and the libraries it is built from"
-footer = "dependency groups from agentpool's uv.lock · plus my other Rust bindings"
-alt = "agentpool and the libraries it is built from: clients it serves, Rust bindings, protocols and agent backends, tools and execution, prompting and UI, a shared foundation and the docs toolchain"
+footer = "dependency groups from agentpool's stack · plus my Rust tools & docs/visuals toolchain"
+alt = "agentpool and the libraries it is built from: clients it serves, Rust in Python and CLI tools, protocols and agent backends, tools and execution, prompting and UI, a shared foundation and the docs and visuals toolchain"
 mmd_viz = "0.14.0"
 columns = 3
 edges = [
@@ -110,7 +110,7 @@ edges = [
   id = "serves"
   name = "Serves"
   color = "cyan"
-  packages = ["Zed", "Toad", "OpenCode", "acptui"]
+  packages = ["Zed", "Toad", "OpenCode", "acptui", "agentpool-rs"]
 
   [[ecosystem.block]]
   id = "hub"
@@ -119,21 +119,21 @@ edges = [
 
   [[ecosystem.block]]
   id = "perf"
-  name = "Performance: Rust in Python"
+  name = "Rust in Python & CLI"
   color = "orange"
-  packages = ["ripgrep-rs", "sublime-search", "frizbee-rs", "mermaid-rs"]
+  packages = ["ripgrep-rs", "sublime-search", "docler-rs", "githarbor-rs", "clapshim"]
 
   [[ecosystem.block]]
   id = "proto"
   name = "Protocols & agent backends"
   color = "violet"
-  packages = ["aclientp", "clawd-code-sdk", "codexed", "pyt3client", "llmling-models", "tokonomics"]
+  packages = ["aclientp", "clawd-code-sdk", "codexed", "pyt3client", "pi-agent-sdk", "tokonomics"]
 
   [[ecosystem.block]]
   id = "tools"
   name = "Tools & execution"
   color = "blue"
-  packages = ["exxec", "docler", "searchly", "evented", "anyvoice"]
+  packages = ["exxec", "searchly", "evented", "anyvoice", "mkconvert"]
 
   [[ecosystem.block]]
   id = "prompt"
@@ -151,10 +151,10 @@ edges = [
 
   [[ecosystem.block]]
   id = "docs"
-  name = "Docs toolchain"
+  name = "Docs & visuals"
   color = "pink"
-  columns = 1
-  packages = ["mknodes<br/>builds agentpool's docs"]
+  columns = 2
+  packages = ["mknodes", "mmd-viz", "framesheet", "demoreel"]
 
 # README.md, built with mknodes (GitHub flavour).
 [readme]
@@ -176,33 +176,16 @@ the releases, sweeps, docs and reviews, and I steer.
 timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents and agent protocols; agentic workflows. UI / UX across stacks runs through all of it."
 footnote = """
 The timeline is an approximation based on the repositories I maintain today; many older packages were deleted, archived or renamed.
-README built with [mknodes](https://github.com/phil65/mknodes) · ecosystem diagram rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
+README built with [mknodes](https://github.com/phil65/mknodes) · project tables refreshed daily from GitHub · ecosystem diagram rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
 """
 
-  [[readme.featured]]
-  links = [["agentpool", "https://github.com/phil65/agentpool"]]
-  what = "Agents of every kind in one YAML file, served over ACP, MCP, AG-UI and OpenCode"
+  [readme.new_projects]
+  title = "New projects"
+  limit = 6
+  exclude = ["phil65"]
 
-  [[readme.featured]]
-  links = [["mknodes", "https://github.com/phil65/mknodes"]]
-  what = "Build Markdown documentation in Python from composable, project-aware nodes"
-
-  [[readme.featured]]
-  links = [["aclientp", "https://github.com/phil65/aclientp"], ["acptui", "https://github.com/phil65/acptui"]]
-  what = "Agent Client Protocol for Python (typed v1 and draft v2), and a terminal UI built on it"
-
-  [[readme.featured]]
-  links = [["upathtools", "https://github.com/phil65/upathtools"], ["jinjarope", "https://github.com/phil65/jinjarope"]]
-  what = "Filesystem toolkit for fsspec / universal-pathlib; Jinja2 toolkit"
-
-  [[readme.featured]]
-  links = [["mmd-viz", "https://github.com/phil65/mmd-viz"], ["framesheet", "https://github.com/phil65/framesheet"]]
-  what = "Mermaid to zero-JS animated SVG; frame-accurate contact sheets of animated SVGs"
-
-  [[readme.featured]]
-  links = [["PrettyQt", "https://github.com/phil65/PrettyQt"]]
-  what = "Pythonic wrapper for PyQt6 / PySide6"
-
-  [[readme.featured]]
-  links = [["script.extendedinfo", "https://github.com/phil65/script.extendedinfo"], ["Estuary", "https://github.com/phil65/skin.estuary"]]
-  what = "Kodi add-on with extended media info; Kodi's default skin"
+  [readme.recent_projects]
+  title = "Recently worked on"
+  limit = 6
+  exclude = ["phil65"]
+  exclude_new = true
