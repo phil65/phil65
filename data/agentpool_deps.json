@@ -1,0 +1,114 @@
+{
+  "root": "agentpool",
+  "direct": [
+    "aclientp",
+    "anyenv",
+    "clawd-code-sdk",
+    "codexed",
+    "docler-rs",
+    "evented",
+    "exxec",
+    "jinjarope",
+    "promptantic",
+    "pyt3client",
+    "ripgrep-rs",
+    "schemez",
+    "searchly",
+    "slashed",
+    "sublime-search",
+    "tokonomics",
+    "toprompt",
+    "upathtools",
+    "yamling"
+  ],
+  "optional": [
+    "anyvoice"
+  ],
+  "transitive": [
+    "clinspector",
+    "epregistry"
+  ],
+  "docs": [
+    "mknodes"
+  ],
+  "edges": {
+    "aclientp": [
+      "anyenv",
+      "upathtools"
+    ],
+    "agentpool": [
+      "aclientp",
+      "anyenv",
+      "anyvoice",
+      "clawd-code-sdk",
+      "codexed",
+      "docler-rs",
+      "evented",
+      "exxec",
+      "jinjarope",
+      "promptantic",
+      "pyt3client",
+      "ripgrep-rs",
+      "schemez",
+      "searchly",
+      "slashed",
+      "sublime-search",
+      "tokonomics",
+      "toprompt",
+      "upathtools",
+      "yamling"
+    ],
+    "clawd-code-sdk": [
+      "anyenv"
+    ],
+    "codexed": [
+      "anyenv"
+    ],
+    "evented": [
+      "anyenv",
+      "jinjarope",
+      "schemez"
+    ],
+    "exxec": [
+      "anyenv",
+      "schemez",
+      "upathtools"
+    ],
+    "jinjarope": [
+      "anyenv",
+      "epregistry",
+      "upathtools"
+    ],
+    "mknodes": [
+      "anyenv",
+      "clinspector",
+      "epregistry",
+      "githarbor",
+      "jinjarope",
+      "upathtools",
+      "yamling"
+    ],
+    "promptantic": [
+      "schemez"
+    ],
+    "searchly": [
+      "anyenv",
+      "schemez"
+    ],
+    "tokonomics": [
+      "anyenv",
+      "schemez"
+    ],
+    "toprompt": [
+      "clinspector",
+      "schemez"
+    ],
+    "upathtools": [
+      "ripgrep-rs"
+    ],
+    "yamling": [
+      "anyenv",
+      "upathtools"
+    ]
+  }
+}

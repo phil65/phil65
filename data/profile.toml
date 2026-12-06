@@ -149,13 +149,17 @@ edges = []
   columns = 2
   packages = ["ripgrep-rs", "sublime-search"]
 
-# Compact architecture view of agentpool: strictly real clients and direct dependencies.
+# Compact architecture view of agentpool: packages & edges auto-generated from uv.lock.
 [agentpool]
+repo = "agentpool"
+lock_url = "https://raw.githubusercontent.com/phil65/agentpool/main/uv.lock"
+extra_packages = ["clawd-code-sdk", "ripgrep-rs"]
 title = "Inside agentpool"
-footer = "clients served and direct dependencies from agentpool's pyproject.toml"
-alt = "Inside agentpool: clients it serves, protocols and agent backends, tools and search, prompting and UI, foundation libraries, and mknodes for docs"
+footer = "auto-generated from agentpool's uv.lock · {count} of my packages"
+alt = "Inside agentpool: clients it serves, and its dependencies across my own packages, auto-generated from uv.lock"
 mmd_viz = "0.14.0"
 columns = 3
+# Edges between package blocks are validated against real edges in uv.lock.
 edges = [
   ["serves", "hub"],
   ["hub", "proto"],
@@ -180,21 +184,22 @@ edges = [
   id = "proto"
   name = "Protocols & backends"
   color = "violet"
-  packages = ["aclientp", "clawd-code-sdk", "codexed", "pyt3client", "tokonomics"]
+  from_blocks = ["proto"]
 
   [[agentpool.block]]
   id = "tools"
   name = "Tools & search"
   color = "blue"
   span = 2
-  columns = 4
-  packages = ["exxec", "docler-rs", "ripgrep-rs", "sublime-search", "searchly", "evented", "anyvoice"]
+  columns = 3
+  from_blocks = ["tools", "search"]
+  default = true
 
   [[agentpool.block]]
   id = "prompt"
   name = "Prompting & UI"
   color = "amber"
-  packages = ["promptantic", "slashed", "toprompt", "jinjarope"]
+  from_blocks = ["prompt"]
 
   [[agentpool.block]]
   id = "found"
@@ -202,14 +207,14 @@ edges = [
   color = "emerald"
   span = 2
   columns = 5
-  packages = ["anyenv", "upathtools", "schemez", "epregistry", "yamling"]
+  from_blocks = ["found"]
 
   [[agentpool.block]]
   id = "docs"
   name = "Docs"
   color = "pink"
   columns = 1
-  packages = ["mknodes"]
+  source = "docs"
 
 # README.md, built with mknodes (GitHub flavour).
 [readme]

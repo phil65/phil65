@@ -103,7 +103,7 @@ block-beta
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/agentpool-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/agentpool-light.svg">
-  <img alt="Inside agentpool: clients it serves, protocols and agent backends, tools and search, prompting and UI, foundation libraries, and mknodes for docs" src="assets/agentpool-light.svg" width="100%">
+  <img alt="Inside agentpool: clients it serves, and its dependencies across my own packages, auto-generated from uv.lock" src="assets/agentpool-light.svg" width="100%">
 </picture>
 
 <details>
@@ -122,12 +122,12 @@ block-beta
     aclientp clawd_code_sdk["clawd-code-sdk"] codexed pyt3client tokonomics
   end
   block:tools["Tools & search"]:2
-    columns 4
-    exxec docler_rs["docler-rs"] ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"] searchly evented anyvoice
+    columns 3
+    exxec docler_rs["docler-rs"] searchly evented anyvoice ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"]
   end
   block:prompt["Prompting & UI"]:1
     columns 2
-    promptantic slashed toprompt jinjarope
+    clinspector promptantic slashed toprompt jinjarope
   end
   block:found["Foundation"]:2
     columns 5

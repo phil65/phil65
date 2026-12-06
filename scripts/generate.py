@@ -31,6 +31,7 @@ import mknodes as mk
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "profile.toml"
 REPOS = ROOT / "data" / "repos.json"
+AGENTPOOL_DEPS = ROOT / "data" / "agentpool_deps.json"
 ASSETS = ROOT / "assets"
 USER = "phil65"
 
@@ -490,25 +491,177 @@ def fetch_repos() -> list[dict[str, object]]:
     return sorted(out, key=lambda r: str(r["name"]).lower())
 
 
+def norm_pkg(name: str) -> str:
+    return name.lower().replace("_", "-")
+
+
+def fetch_lock_deps(
+    lock_url: str, root_pkg: str, own_packages: set[str]
+) -> dict[str, object]:
+    """Fetch a uv.lock and extract the dependency subgraph restricted to own_packages."""
+    req = urllib.request.Request(lock_url, headers={"User-Agent": "profile-generator"})
+    with urllib.request.urlopen(req) as r:
+        lock = tomllib.loads(r.read().decode())
+    pkgs = {norm_pkg(p["name"]): p for p in lock.get("package", [])}
+    root_norm = norm_pkg(root_pkg)
+    root = pkgs[root_norm]
+
+    def dep_names(items: list[dict[str, object]]) -> set[str]:
+        return {norm_pkg(str(d["name"])) for d in items}
+
+    direct = dep_names(root.get("dependencies", [])) & own_packages
+    optional = (
+        {
+            d
+            for items in root.get("optional-dependencies", {}).values()
+            for d in dep_names(items)
+        }
+        & own_packages
+    ) - direct
+    docs_direct = (
+        dep_names(root.get("dev-dependencies", {}).get("docs", [])) & own_packages
+    )
+
+    runtime = set(direct | optional)
+    queue = list(runtime)
+    edges: dict[str, list[str]] = {root_norm: sorted(direct | optional)}
+    while queue:
+        cur = queue.pop()
+        if cur not in pkgs:
+            continue
+        ds = (dep_names(pkgs[cur].get("dependencies", [])) & own_packages) - {cur}
+        if ds:
+            edges[cur] = sorted(ds)
+        for d in ds:
+            if d not in runtime:
+                runtime.add(d)
+                queue.append(d)
+
+    docs_only = sorted(docs_direct - runtime)
+    for cur in docs_only:
+        if cur in pkgs:
+            ds = (dep_names(pkgs[cur].get("dependencies", [])) & own_packages) - {cur}
+            if ds:
+                edges[cur] = sorted(ds)
+
+    return {
+        "root": root_norm,
+        "direct": sorted(direct),
+        "optional": sorted(optional),
+        "transitive": sorted(runtime - direct - optional),
+        "docs": docs_only,
+        "edges": dict(sorted(edges.items())),
+    }
+
+
+def resolve_agentpool_cfg(cfg: dict, deps: dict[str, object]) -> dict:
+    """Populate the agentpool diagram blocks and validate edges from uv.lock data."""
+    ap = dict(cfg["agentpool"])
+    # Reuse topic block membership + display order from [ecosystem]
+    topic_of: dict[str, str] = {}
+    order_of: dict[str, int] = {}
+    idx = 0
+    for eb in cfg["ecosystem"]["block"]:
+        for raw in eb.get("packages", []):
+            key = norm_pkg(raw.split(" ")[0])
+            topic_of[key] = eb["id"]
+            order_of[key] = idx
+            idx += 1
+
+    runtime_set = (
+        set(deps["direct"]) | set(deps["optional"]) | set(deps["transitive"])  # type: ignore[arg-type]
+    )
+    docs_set = set(deps["docs"])  # type: ignore[arg-type]
+    assigned: set[str] = set()
+    blocks: list[dict] = []
+    default_block: dict | None = None
+
+    for raw_b in ap["block"]:
+        b = dict(raw_b)
+        if b.get("hub") or "packages" in b:
+            blocks.append(b)
+            continue
+        if b.get("source") == "docs":
+            chosen = sorted(docs_set, key=lambda p: (order_of.get(p, 9999), p))
+        else:
+            wanted = set(b.get("from_blocks", []))
+            chosen = sorted(
+                (p for p in runtime_set if topic_of.get(p) in wanted),
+                key=lambda p: (order_of.get(p, 9999), p),
+            )
+            assigned.update(chosen)
+        b["packages"] = chosen
+        if b.get("default"):
+            default_block = b
+        blocks.append(b)
+
+    if (leftover := sorted(runtime_set - assigned)) and default_block is not None:
+        default_block["packages"] = [*default_block["packages"], *leftover]
+
+    blocks = [b for b in blocks if b.get("hub") or b.get("packages")]
+    block_pkgs = {
+        b["id"]: {norm_pkg(p) for p in b.get("packages", [])}
+        for b in blocks
+        if not b.get("hub")
+    }
+    pkg_edges: dict[str, list[str]] = deps["edges"]  # type: ignore[assignment]
+    root_norm = str(deps["root"])
+
+    valid_edges: list[list[str]] = []
+    for src, dst in ap.get("edges", []):
+        if src not in {b["id"] for b in blocks} or dst not in {b["id"] for b in blocks}:
+            continue
+        if dst == "hub":
+            valid_edges.append([src, dst])
+        elif src == "hub":
+            hub_deps = set(pkg_edges.get(root_norm, []))
+            if hub_deps & block_pkgs.get(dst, set()):
+                valid_edges.append([src, dst])
+        else:
+            src_deps = {d for p in block_pkgs.get(src, set()) for d in pkg_edges.get(p, [])}
+            if src_deps & block_pkgs.get(dst, set()):
+                valid_edges.append([src, dst])
+
+    total = len(runtime_set | docs_set)
+    ap["block"] = blocks
+    ap["edges"] = valid_edges
+    ap["footer"] = ap["footer"].replace("{count}", str(total))
+    return ap
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument(
-        "--fetch", action="store_true", help="refresh data/repos.json first"
+        "--fetch",
+        action="store_true",
+        help="refresh data/repos.json and data/agentpool_deps.json first",
     )
     args = ap.parse_args()
-    if args.fetch:
-        REPOS.write_text(json.dumps(fetch_repos(), indent=2) + "\n")
-    repos = json.loads(REPOS.read_text())
-    stars = {str(r["name"]): int(r["stars"]) for r in repos}
     cfg = tomllib.loads(DATA.read_text())
+    if args.fetch:
+        repos_data = fetch_repos()
+        REPOS.write_text(json.dumps(repos_data, indent=2) + "\n")
+        own_pkgs = {norm_pkg(str(r["name"])) for r in repos_data} | {
+            norm_pkg(p) for p in cfg["agentpool"].get("extra_packages", [])
+        }
+        ap_deps = fetch_lock_deps(
+            cfg["agentpool"]["lock_url"], cfg["agentpool"]["repo"], own_pkgs
+        )
+        AGENTPOOL_DEPS.write_text(json.dumps(ap_deps, indent=2) + "\n")
+    repos = json.loads(REPOS.read_text())
+    ap_deps = json.loads(AGENTPOOL_DEPS.read_text())
+    stars = {str(r["name"]): int(r["stars"]) for r in repos}
     ASSETS.mkdir(exist_ok=True)
     for name, theme in THEMES.items():
         svg = render_timeline(cfg["timeline"], theme)
         (ASSETS / f"timeline-{name}.svg").write_text(svg)
         print(f"timeline-{name}.svg: {len(svg.encode()) / 1024:.1f} KB")
+    diagram_cfgs = {
+        "ecosystem": cfg["ecosystem"],
+        "agentpool": resolve_agentpool_cfg(cfg, ap_deps),
+    }
     diagrams: dict[str, str] = {}
-    for diagram_name in ("ecosystem", "agentpool"):
-        dcfg = cfg[diagram_name]
+    for diagram_name, dcfg in diagram_cfgs.items():
         mermaid = block_mermaid(dcfg, stars)
         diagrams[diagram_name] = mermaid
         src = ASSETS / f"{diagram_name}.mmd"
