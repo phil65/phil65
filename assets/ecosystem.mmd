@@ -1,47 +1,42 @@
 block-beta
   columns 3
-  block:serves["Serves"]:1
+  block:apps["Agent apps & workspaces"]:1
     columns 2
-    Zed Toad OpenCode acptui agentpool_rs["agentpool-rs"]
+    agentpool__203["agentpool ★203"] agentpool_rs["agentpool-rs"] acptui Contexter
   end
-  hub["agentpool ★203<br/>agents of every kind<br/>in one YAML file<br/>ACP · MCP · AG-UI"]
-  block:perf["Rust in Python & CLI"]:1
+  block:desktop["Desktop & CAD"]:1
     columns 2
-    ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"] docler_rs["docler-rs"] githarbor_rs["githarbor-rs"] clapshim
+    PrettyQt datacook cutepandas formcad
+  end
+  block:docs["Docs, visuals & demos"]:1
+    columns 2
+    mknodes mmd_viz["mmd-viz"] framesheet demoreel
   end
   block:proto["Protocols & agent backends"]:1
     columns 2
     aclientp clawd_code_sdk["clawd-code-sdk"] codexed pyt3client pi_agent_sdk["pi-agent-sdk"] tokonomics
   end
-  block:tools["Tools & execution"]:1
+  block:tools["Tools, I/O & conversion"]:1
     columns 2
-    exxec searchly evented anyvoice mkconvert
+    exxec docler_rs["docler-rs"] githarbor_rs["githarbor-rs"] searchly evented anyvoice
   end
-  block:prompt["Prompting & UI"]:1
+  block:prompt["CLI, prompting & templates"]:1
     columns 2
-    promptantic slashed toprompt jinjarope clinspector
+    clinspector clapshim promptantic slashed toprompt jinjarope
   end
-  block:found["Foundation"]:2
+  block:found["Python foundation"]:2
     columns 5
     anyenv upathtools schemez epregistry yamling
   end
-  block:docs["Docs & visuals"]:1
+  block:search["Search engines"]:1
     columns 2
-    mknodes mmd_viz["mmd-viz"] framesheet demoreel
+    ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"]
   end
-  serves --> hub
-  hub --> perf
-  hub --> proto
-  hub --> tools
-  hub --> prompt
-  proto --> found
-  tools --> found
-  docs --> found
-  class serves cyan
-  class hub hub
-  class perf orange
+  class apps cyan
+  class desktop orange
+  class docs pink
   class proto violet
   class tools blue
   class prompt amber
   class found emerald
-  class docs pink
+  class search indigo

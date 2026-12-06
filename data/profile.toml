@@ -1,5 +1,5 @@
 # Data for the profile README and its graphics. Edit this file, then run:
-#   uv run scripts/generate.py            # README.md, assets/*.svg, assets/ecosystem.mmd
+#   uv run scripts/generate.py            # README.md, assets/*.svg, assets/*.mmd
 #   uv run scripts/generate.py --fetch    # refresh data/repos.json from the GitHub API first
 #
 # Labels may contain {stars:<repo>}, replaced with the count from data/repos.json.
@@ -76,7 +76,7 @@ ui = "full-stack web apps"
 
 [[timeline.period]]
 years = "2026"
-name = "Workflows"
+name = "Agent-built"
 color = "cyan"
 topics = [
   "coding-agent backends",
@@ -86,42 +86,35 @@ topics = [
 ]
 ui = "terminal UIs, Rust desktop"
 
-# Ecosystem: written as a Mermaid block-beta diagram (assets/ecosystem.mmd), rendered by mmd-viz.
+# Main ecosystem diagram: all active projects grouped strictly by topic (no dependency arrows).
+# Written as a Mermaid block-beta diagram (assets/ecosystem.mmd), rendered by mmd-viz.
 # Blocks fill a grid of `columns` in order; `span` widens a block, `columns` sets its chip grid.
 # Colours are mmd-viz accents (cyan, indigo, amber, emerald, pink, rose, violet, blue, orange, teal).
 [ecosystem]
-title = "agentpool and the libraries it is built from"
-footer = "dependency groups from agentpool's stack · plus my Rust tools & docs/visuals toolchain"
-alt = "agentpool and the libraries it is built from: clients it serves, Rust in Python and CLI tools, protocols and agent backends, tools and execution, prompting and UI, a shared foundation and the docs and visuals toolchain"
+title = "Active open-source ecosystem"
+footer = "grouped by topic across Python, Rust and TypeScript · see below for agentpool's dependency graph"
+alt = "Active open-source ecosystem grouped by topic: agent apps and workspaces, desktop and CAD, docs and visuals, protocols and agent backends, tools and conversion, CLI and prompting, Python foundation, and search engines"
 mmd_viz = "0.14.0"
 columns = 3
-edges = [
-  ["serves", "hub"],
-  ["hub", "perf"],
-  ["hub", "proto"],
-  ["hub", "tools"],
-  ["hub", "prompt"],
-  ["proto", "found"],
-  ["tools", "found"],
-  ["docs", "found"],
-]
+edges = []
 
   [[ecosystem.block]]
-  id = "serves"
-  name = "Serves"
+  id = "apps"
+  name = "Agent apps & workspaces"
   color = "cyan"
-  packages = ["Zed", "Toad", "OpenCode", "acptui", "agentpool-rs"]
+  packages = ["agentpool ★{stars:agentpool}", "agentpool-rs", "acptui", "Contexter"]
 
   [[ecosystem.block]]
-  id = "hub"
-  hub = true
-  label = ["agentpool ★{stars:agentpool}", "agents of every kind", "in one YAML file", "ACP · MCP · AG-UI"]
-
-  [[ecosystem.block]]
-  id = "perf"
-  name = "Rust in Python & CLI"
+  id = "desktop"
+  name = "Desktop & CAD"
   color = "orange"
-  packages = ["ripgrep-rs", "sublime-search", "docler-rs", "githarbor-rs", "clapshim"]
+  packages = ["PrettyQt", "datacook", "cutepandas", "formcad"]
+
+  [[ecosystem.block]]
+  id = "docs"
+  name = "Docs, visuals & demos"
+  color = "pink"
+  packages = ["mknodes", "mmd-viz", "framesheet", "demoreel"]
 
   [[ecosystem.block]]
   id = "proto"
@@ -131,17 +124,79 @@ edges = [
 
   [[ecosystem.block]]
   id = "tools"
-  name = "Tools & execution"
+  name = "Tools, I/O & conversion"
   color = "blue"
-  packages = ["exxec", "searchly", "evented", "anyvoice", "mkconvert"]
+  packages = ["exxec", "docler-rs", "githarbor-rs", "searchly", "evented", "anyvoice"]
 
   [[ecosystem.block]]
   id = "prompt"
-  name = "Prompting & UI"
+  name = "CLI, prompting & templates"
   color = "amber"
-  packages = ["promptantic", "slashed", "toprompt", "jinjarope", "clinspector"]
+  packages = ["clinspector", "clapshim", "promptantic", "slashed", "toprompt", "jinjarope"]
 
   [[ecosystem.block]]
+  id = "found"
+  name = "Python foundation"
+  color = "emerald"
+  span = 2
+  columns = 5
+  packages = ["anyenv", "upathtools", "schemez", "epregistry", "yamling"]
+
+  [[ecosystem.block]]
+  id = "search"
+  name = "Search engines"
+  color = "indigo"
+  columns = 2
+  packages = ["ripgrep-rs", "sublime-search"]
+
+# Compact architecture view of agentpool: strictly real clients and direct dependencies.
+[agentpool]
+title = "Inside agentpool"
+footer = "clients served and direct dependencies from agentpool's pyproject.toml"
+alt = "Inside agentpool: clients it serves, protocols and agent backends, tools and search, prompting and UI, foundation libraries, and mknodes for docs"
+mmd_viz = "0.14.0"
+columns = 3
+edges = [
+  ["serves", "hub"],
+  ["hub", "proto"],
+  ["hub", "tools"],
+  ["hub", "prompt"],
+  ["tools", "found"],
+  ["docs", "found"],
+]
+
+  [[agentpool.block]]
+  id = "serves"
+  name = "Serves"
+  color = "cyan"
+  packages = ["Zed", "Toad", "OpenCode", "acptui", "agentpool-rs"]
+
+  [[agentpool.block]]
+  id = "hub"
+  hub = true
+  label = ["agentpool ★{stars:agentpool}", "agents of every kind", "in one YAML file", "ACP · MCP · AG-UI"]
+
+  [[agentpool.block]]
+  id = "proto"
+  name = "Protocols & backends"
+  color = "violet"
+  packages = ["aclientp", "clawd-code-sdk", "codexed", "pyt3client", "tokonomics"]
+
+  [[agentpool.block]]
+  id = "tools"
+  name = "Tools & search"
+  color = "blue"
+  span = 2
+  columns = 4
+  packages = ["exxec", "docler-rs", "ripgrep-rs", "sublime-search", "searchly", "evented", "anyvoice"]
+
+  [[agentpool.block]]
+  id = "prompt"
+  name = "Prompting & UI"
+  color = "amber"
+  packages = ["promptantic", "slashed", "toprompt", "jinjarope"]
+
+  [[agentpool.block]]
   id = "found"
   name = "Foundation"
   color = "emerald"
@@ -149,34 +204,36 @@ edges = [
   columns = 5
   packages = ["anyenv", "upathtools", "schemez", "epregistry", "yamling"]
 
-  [[ecosystem.block]]
+  [[agentpool.block]]
   id = "docs"
-  name = "Docs & visuals"
+  name = "Docs"
   color = "pink"
-  columns = 2
-  packages = ["mknodes", "mmd-viz", "framesheet", "demoreel"]
+  columns = 1
+  packages = ["mknodes"]
 
 # README.md, built with mknodes (GitHub flavour).
 [readme]
 greeting = "Hi, I'm Philipp"
 intro = """
-I build developer tools in Python, and have done UI/UX on many stacks since 2012:
-Kodi (160 merged PRs to its C++ core, plus Python add-ons and templated skin markup), Qt desktop
-apps, web, terminal UIs and editor extensions. Today most of it flows into **[agentpool](https://github.com/phil65/agentpool)**,
-an experimental hub that connects AI agents over ACP and MCP.
+I build open-source tools, workspaces and libraries across Python, Rust and TypeScript. Before AI
+did any of the heavy lifting, I spent a decade doing UI/UX and systems work across stacks:
+Kodi (160 merged PRs to its C++ core, its default skin Estuary, Python add-ons and templated skin
+markup), Qt desktop apps, web apps, terminal UIs and editor extensions.
 
-Alongside it I'm building **[Contexter](https://contexter.net)**, an AI workspace built on a virtual
-file system: every kind of content, from documents and slides to diagrams, tables, boards and maps,
-lives in a declarative text format (Markdown, Marp, Mermaid, Typst, GeoJSON, JSON), so agents can
-read, search, diff and edit it like code, and every change comes back to you for review.
+Today most of it flows into **[agentpool](https://github.com/phil65/agentpool)**—an experimental
+hub connecting AI agents over ACP, MCP and AG-UI—and **[Contexter](https://contexter.net)**, an AI
+workspace built on a virtual file system where documents, slides, diagrams, tables, boards and maps
+live in declarative text formats (Markdown, Marp, Mermaid, Typst, GeoJSON, JSON), so agents can
+read, search, diff and edit them like code while every change comes back to you for review.
 
 These days my AI agents maintain the whole stack: they plan, delegate tasks to other agents, run
 the releases, sweeps, docs and reviews, and I steer.
 """
-timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents and agent protocols; agentic workflows. UI / UX across stacks runs through all of it."
+timeline_alt = "How my focus moved, 2012 to now: Kodi; desktop UI and data science; docs and static sites; LLM tooling; agents and agent protocols; agent-built projects. UI / UX across stacks runs through all of it."
+agentpool_heading = "Inside agentpool"
 footnote = """
 The timeline is an approximation based on the repositories I maintain today; many older packages were deleted, archived or renamed.
-README built with [mknodes](https://github.com/phil65/mknodes) · project tables refreshed daily from GitHub · ecosystem diagram rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
+README built with [mknodes](https://github.com/phil65/mknodes) · project tables refreshed daily from GitHub · diagrams rendered from Mermaid with [mmd-viz](https://github.com/phil65/mmd-viz) · timeline drawn by [`scripts/generate.py`](scripts/generate.py) · all from [`data/profile.toml`](data/profile.toml).
 """
 
   [readme.new_projects]

@@ -1,0 +1,40 @@
+block-beta
+  columns 3
+  block:serves["Serves"]:1
+    columns 2
+    Zed Toad OpenCode acptui agentpool_rs["agentpool-rs"]
+  end
+  hub["agentpool ★203<br/>agents of every kind<br/>in one YAML file<br/>ACP · MCP · AG-UI"]
+  block:proto["Protocols & backends"]:1
+    columns 2
+    aclientp clawd_code_sdk["clawd-code-sdk"] codexed pyt3client tokonomics
+  end
+  block:tools["Tools & search"]:2
+    columns 4
+    exxec docler_rs["docler-rs"] ripgrep_rs["ripgrep-rs"] sublime_search["sublime-search"] searchly evented anyvoice
+  end
+  block:prompt["Prompting & UI"]:1
+    columns 2
+    promptantic slashed toprompt jinjarope
+  end
+  block:found["Foundation"]:2
+    columns 5
+    anyenv upathtools schemez epregistry yamling
+  end
+  block:docs["Docs"]:1
+    columns 1
+    mknodes
+  end
+  serves --> hub
+  hub --> proto
+  hub --> tools
+  hub --> prompt
+  tools --> found
+  docs --> found
+  class serves cyan
+  class hub hub
+  class proto violet
+  class tools blue
+  class prompt amber
+  class found emerald
+  class docs pink

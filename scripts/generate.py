@@ -321,8 +321,8 @@ def node_id(name: str) -> str:
     return re.sub(r"\W", "_", name.split("<")[0])
 
 
-def ecosystem_mermaid(cfg: dict, stars: dict[str, int]) -> str:
-    """The ecosystem as a Mermaid block-beta diagram (panels via `class <block> <accent>`)."""
+def block_mermaid(cfg: dict, stars: dict[str, int]) -> str:
+    """Render a Mermaid block-beta diagram (panels via `class <block> <accent>`)."""
     lines = ["block-beta", f"  columns {cfg['columns']}"]
     classes = []
     for b in cfg["block"]:
@@ -334,14 +334,16 @@ def ecosystem_mermaid(cfg: dict, stars: dict[str, int]) -> str:
         span = b.get("span", 1)
         lines.append(f'  block:{b["id"]}["{b["name"]}"]:{span}')
         lines.append(f"    columns {b.get('columns', 2)}")
-        nodes = [
-            p if re.fullmatch(r"[A-Za-z_]\w*", p) else f'{node_id(p)}["{p}"]'
-            for p in b["packages"]
-        ]
+        nodes = []
+        for raw in b["packages"]:
+            p = fill_stars(raw, stars)
+            nodes.append(
+                p if re.fullmatch(r"[A-Za-z_]\w*", p) else f'{node_id(p)}["{p}"]'
+            )
         lines.append("    " + " ".join(nodes))
         lines.append("  end")
         classes.append(f"  class {b['id']} {b['color']}")
-    lines += [f"  {a} --> {b}" for a, b in cfg["edges"]]
+    lines += [f"  {a} --> {b}" for a, b in cfg.get("edges", [])]
     return "\n".join([*lines, *classes]) + "\n"
 
 
@@ -395,7 +397,11 @@ def repo_table(
     return mk.MkTable(rows)
 
 
-def build_readme(cfg: dict, mermaid: str, repos: list[dict[str, object]]) -> str:
+def build_readme(
+    cfg: dict,
+    diagrams: dict[str, str],
+    repos: list[dict[str, object]],
+) -> str:
     rd = cfg["readme"]
     page = mk.MkPage()
     page += mk.MkHeader(rd["greeting"], level=3)
@@ -405,7 +411,8 @@ def build_readme(cfg: dict, mermaid: str, repos: list[dict[str, object]]) -> str
     page += mk.MkText(picture("ecosystem", cfg["ecosystem"]["alt"]))
     # ```mmd: GitHub highlights it as Mermaid but does not render it as a diagram
     page += mk.MkDetailsBlock(
-        mk.MkCode(mermaid.rstrip(), language="mmd"), title="Mermaid source"
+        mk.MkCode(diagrams["ecosystem"].rstrip(), language="mmd"),
+        title="Mermaid source",
     )
     new_cfg = rd["new_projects"]
     new_repos = select_repos(
@@ -429,6 +436,13 @@ def build_readme(cfg: dict, mermaid: str, repos: list[dict[str, object]]) -> str
     )
     page += mk.MkHeader(recent_cfg["title"], level=4)
     page += repo_table(recent_repos, date_field="pushed_at", date_label="Updated")
+
+    page += mk.MkHeader(rd["agentpool_heading"], level=4)
+    page += mk.MkText(picture("agentpool", cfg["agentpool"]["alt"]))
+    page += mk.MkDetailsBlock(
+        mk.MkCode(diagrams["agentpool"].rstrip(), language="mmd"),
+        title="Mermaid source",
+    )
 
     page += mk.MkDetailsBlock("![Metrics](/github-metrics.svg)", title="GitHub metrics")
     page += mk.MkText(
@@ -492,14 +506,18 @@ def main() -> None:
         svg = render_timeline(cfg["timeline"], theme)
         (ASSETS / f"timeline-{name}.svg").write_text(svg)
         print(f"timeline-{name}.svg: {len(svg.encode()) / 1024:.1f} KB")
-    mermaid = ecosystem_mermaid(cfg["ecosystem"], stars)
-    src = ASSETS / "ecosystem.mmd"
-    src.write_text(mermaid)
-    for name in THEMES:
-        out = ASSETS / f"ecosystem-{name}.svg"
-        render_mermaid(src, out, name, cfg["ecosystem"])
-        print(f"{out.name}: {out.stat().st_size / 1024:.1f} KB")
-    (ROOT / "README.md").write_text(build_readme(cfg, mermaid, repos))
+    diagrams: dict[str, str] = {}
+    for diagram_name in ("ecosystem", "agentpool"):
+        dcfg = cfg[diagram_name]
+        mermaid = block_mermaid(dcfg, stars)
+        diagrams[diagram_name] = mermaid
+        src = ASSETS / f"{diagram_name}.mmd"
+        src.write_text(mermaid)
+        for theme_name in THEMES:
+            out = ASSETS / f"{diagram_name}-{theme_name}.svg"
+            render_mermaid(src, out, theme_name, dcfg)
+            print(f"{out.name}: {out.stat().st_size / 1024:.1f} KB")
+    (ROOT / "README.md").write_text(build_readme(cfg, diagrams, repos))
     print("README.md")
 
 
