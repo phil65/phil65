@@ -9,6 +9,7 @@
     "evented",
     "exxec",
     "jinjarope",
+    "jsonlscan",
     "promptantic",
     "pyt3client",
     "ripgrep-rs",
@@ -24,7 +25,8 @@
     "anyvoice-rs"
   ],
   "transitive": [
-    "epregistry"
+    "epregistry",
+    "stdiorpc"
   ],
   "docs": [
     "mknodes"
@@ -32,6 +34,7 @@
   "edges": {
     "aclientp": [
       "anyenv",
+      "stdiorpc",
       "upathtools"
     ],
     "agentpool": [
@@ -44,6 +47,7 @@
       "evented",
       "exxec",
       "jinjarope",
+      "jsonlscan",
       "promptantic",
       "pyt3client",
       "ripgrep-rs",
@@ -80,7 +84,7 @@
       "anyenv",
       "clinspector",
       "epregistry",
-      "githarbor",
+      "githarbor-rs",
       "jinjarope",
       "upathtools",
       "yamling"
