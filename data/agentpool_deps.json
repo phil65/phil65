@@ -17,15 +17,13 @@
     "slashed",
     "sublime-search",
     "tokonomics",
-    "toprompt",
     "upathtools",
     "yamling"
   ],
   "optional": [
-    "anyvoice"
+    "anyvoice-rs"
   ],
   "transitive": [
-    "clinspector",
     "epregistry"
   ],
   "docs": [
@@ -39,7 +37,7 @@
     "agentpool": [
       "aclientp",
       "anyenv",
-      "anyvoice",
+      "anyvoice-rs",
       "clawd-code-sdk",
       "codexed",
       "docler-rs",
@@ -54,7 +52,6 @@
       "slashed",
       "sublime-search",
       "tokonomics",
-      "toprompt",
       "upathtools",
       "yamling"
     ],
@@ -97,10 +94,6 @@
     ],
     "tokonomics": [
       "anyenv",
-      "schemez"
-    ],
-    "toprompt": [
-      "clinspector",
       "schemez"
     ],
     "upathtools": [

@@ -132,7 +132,7 @@ edges = []
   id = "prompt"
   name = "CLI, prompting & templates"
   color = "amber"
-  packages = ["clinspector", "clapshim", "promptantic", "slashed", "toprompt", "jinjarope"]
+  packages = ["clinspector", "clapshim", "promptantic", "slashed", "jinjarope"]
 
   [[ecosystem.block]]
   id = "found"

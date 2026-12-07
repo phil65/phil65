@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                                | Language   | What it is                                                                                                                        | Created    |
-| ------------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [acp-web](https://github.com/phil65/acp-web)           | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge              | 2026-12-06 |
-| [clapshim](https://github.com/phil65/clapshim)         | Rust       | Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)                             | 2026-12-06 |
-| [formcad](https://github.com/phil65/formcad)           | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                    | 2026-12-06 |
-| [githarbor-rs](https://github.com/phil65/githarbor-rs) | Rust       | Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-06 |
-| [docler-rs](https://github.com/phil65/docler-rs)       | Rust       | Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API                   | 2026-12-02 |
-| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk) | Python     | Unofficial async Python client for the pi coding agent's RPC mode                                                                 | 2026-11-30 |
+| Project                                                            | Language   | What it is                                                                                                           | Created    |
+| ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                   | 2026-12-06 |
+| [ghost-prompt](https://github.com/phil65/ghost-prompt)             | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion                    | 2026-12-06 |
+| [anyvoice-rs](https://github.com/phil65/anyvoice-rs)               | Rust       | Fast async Rust Text-to-Speech library with CLI, napi-rs (Node/Bun/TS), and PyO3 (Python) bindings                   | 2026-12-06 |
+| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                      | 2026-12-06 |
+| [acp-web](https://github.com/phil65/acp-web)                       | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge | 2026-12-06 |
+| [clapshim](https://github.com/phil65/clapshim)                     | Rust       | Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)                | 2026-12-06 |
 
 #### Recently worked on
 
-| Project                                                        | Language | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [clinspector](https://github.com/phil65/clinspector)           | Python   | Introspect Python CLI apps (Typer, Click, Cleo, Cappa, Cyclopts, argparse) into structured data                                  | 2026-12-06 |
-| [mknodes](https://github.com/phil65/mknodes)                   | Python   | Build Markdown documentation in Python from composable, project-aware nodes                                                      | 2026-12-06 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python   | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-06 |
-| [pyt3client](https://github.com/phil65/pyt3client)             | Python   | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-06 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python   | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-05 |
-| [datacook](https://github.com/phil65/datacook)                 | Python   | Qt desktop tool for pandas data analysis that records every transformation as replayable Python code                             | 2026-12-05 |
+| Project                                                | Language   | What it is                                                                                                      | Updated    |
+| ------------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------- | ---------- |
+| [aclientp](https://github.com/phil65/aclientp)         | Python     | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema              | 2026-12-07 |
+| [agentpool](https://github.com/phil65/agentpool)       | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode      | 2026-12-07 |
+| [demoreel](https://github.com/phil65/demoreel)         | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen       | 2026-12-07 |
+| [docler-rs](https://github.com/phil65/docler-rs)       | Rust       | Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API | 2026-12-06 |
+| [upathtools](https://github.com/phil65/upathtools)     | Python     | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib          | 2026-12-06 |
+| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk) | Python     | Unofficial async Python client for the pi coding agent's RPC mode                                               | 2026-12-06 |
 
 #### Inside agentpool
 
