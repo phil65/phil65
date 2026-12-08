@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                  | Language | What it is                                                                                                 | Updated    |
-| -------------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool](https://github.com/phil65/agentpool)         | Python   | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode | 2026-12-07 |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)   | Rust     | Native Rust desktop ACP v2 client built with GPUI Kit                                                      | 2026-12-07 |
-| [aclientp](https://github.com/phil65/aclientp)           | Python   | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema         | 2026-12-07 |
-| [exxec](https://github.com/phil65/exxec)                 | Python   | Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes             | 2026-12-07 |
-| [copier-phil65](https://github.com/phil65/copier-phil65) | Jinja    | Copier template for my own projects                                                                        | 2026-12-07 |
-| [upathtools](https://github.com/phil65/upathtools)       | Python   | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib     | 2026-12-07 |
+| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
+| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-08 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-07 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-07 |
+| [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-07 |
+| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-07 |
+| [mmd-viz](https://github.com/phil65/mmd-viz)                   | TypeScript | Turn Mermaid diagrams into sleek, zero-JS animated SVGs (powered by Pele)                                                        | 2026-12-07 |
 
 #### Inside agentpool
 
