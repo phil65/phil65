@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                                            | Language   | What it is                                                                                                           | Created    |
-| ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [jsonlscan](https://github.com/phil65/jsonlscan)                   | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)                     | 2026-12-07 |
-| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                   | 2026-12-06 |
-| [ghost-prompt](https://github.com/phil65/ghost-prompt)             | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion                    | 2026-12-06 |
-| [anyvoice-rs](https://github.com/phil65/anyvoice-rs)               | Rust       | Fast async Rust Text-to-Speech library with CLI, napi-rs (Node/Bun/TS), and PyO3 (Python) bindings                   | 2026-12-06 |
-| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                      | 2026-12-06 |
-| [acp-web](https://github.com/phil65/acp-web)                       | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge | 2026-12-06 |
+| Project                                                            | Language   | What it is                                                                                                   | Created    |
+| ------------------------------------------------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| [shlens](https://github.com/phil65/shlens)                         | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust, Python) | 2026-12-09 |
+| [jsonlscan](https://github.com/phil65/jsonlscan)                   | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)             | 2026-12-07 |
+| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python           | 2026-12-06 |
+| [ghost-prompt](https://github.com/phil65/ghost-prompt)             | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion            | 2026-12-06 |
+| [anyvoice-rs](https://github.com/phil65/anyvoice-rs)               | Rust       | Fast async Rust Text-to-Speech library with CLI, napi-rs (Node/Bun/TS), and PyO3 (Python) bindings           | 2026-12-06 |
+| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry              | 2026-12-06 |
 
 #### Recently worked on
 
 | Project                                                        | Language   | What it is                                                                                                                       | Updated    |
 | -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-08 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-07 |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-07 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-09 |
+| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-09 |
+| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-09 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-08 |
+| [pyt3client](https://github.com/phil65/pyt3client)             | Python     | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-08 |
 | [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-07 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-07 |
-| [mmd-viz](https://github.com/phil65/mmd-viz)                   | TypeScript | Turn Mermaid diagrams into sleek, zero-JS animated SVGs (powered by Pele)                                                        | 2026-12-07 |
 
 #### Inside agentpool
 
