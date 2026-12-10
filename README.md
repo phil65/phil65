@@ -41,12 +41,12 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                        | Language   | What it is                                                                                                                       | Updated    |
 | -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-09 |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-09 |
-| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-09 |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-08 |
-| [pyt3client](https://github.com/phil65/pyt3client)             | Python     | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-08 |
-| [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-07 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-10 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-10 |
+| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-10 |
+| [yamling](https://github.com/phil65/yamling)                   | Python     | Enhanced YAML loading and dumping                                                                                                | 2026-12-10 |
+| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-10 |
+| [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-10 |
 
 #### Inside agentpool
 
