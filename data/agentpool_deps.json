@@ -60,10 +60,12 @@
       "yamling"
     ],
     "clawd-code-sdk": [
-      "anyenv"
+      "anyenv",
+      "stdiorpc"
     ],
     "codexed": [
-      "anyenv"
+      "anyenv",
+      "stdiorpc"
     ],
     "evented": [
       "anyenv",

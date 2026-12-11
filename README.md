@@ -41,12 +41,12 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                        | Language   | What it is                                                                                                                       | Updated    |
 | -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-10 |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                            | 2026-12-10 |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-10 |
-| [yamling](https://github.com/phil65/yamling)                   | Python     | Enhanced YAML loading and dumping                                                                                                | 2026-12-10 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-10 |
-| [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-10 |
+| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-11 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-11 |
+| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-11 |
+| [codexed](https://github.com/phil65/codexed)                   | Python     | Async, typed Python client for the OpenAI Codex app-server JSON-RPC protocol                                                     | 2026-12-11 |
+| [anyenv](https://github.com/phil65/anyenv)                     | Python     | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)                            | 2026-12-11 |
+| [pyt3client](https://github.com/phil65/pyt3client)             | Python     | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-11 |
 
 #### Inside agentpool
 
