@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-11 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-11 |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-11 |
-| [codexed](https://github.com/phil65/codexed)                   | Python     | Async, typed Python client for the OpenAI Codex app-server JSON-RPC protocol                                                     | 2026-12-11 |
-| [anyenv](https://github.com/phil65/anyenv)                     | Python     | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)                            | 2026-12-11 |
-| [pyt3client](https://github.com/phil65/pyt3client)             | Python     | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-11 |
+| Project                                            | Language | What it is                                                                                                     | Updated    |
+| -------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------- | ---------- |
+| [agentpool](https://github.com/phil65/agentpool)   | Python   | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode     | 2026-12-12 |
+| [upathtools](https://github.com/phil65/upathtools) | Python   | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib         | 2026-12-12 |
+| [aclientp](https://github.com/phil65/aclientp)     | Python   | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema             | 2026-12-12 |
+| [evented](https://github.com/phil65/evented)       | Python   | Async event sources (file watching, webhooks, email, cron) with typed pydantic events and an event manager     | 2026-12-12 |
+| [schemez](https://github.com/phil65/schemez)       | Python   | Pydantic toolkit for function schemas, JSON Schema to model conversion, tool code generation and config models | 2026-12-12 |
+| [Searchly](https://github.com/phil65/Searchly)     | Python   | Unified async clients for web and news search APIs, built for AI agents                                        | 2026-12-12 |
 
 #### Inside agentpool
 
