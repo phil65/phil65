@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                                            | Language   | What it is                                                                                                   | Created    |
-| ------------------------------------------------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
-| [shlens](https://github.com/phil65/shlens)                         | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust, Python) | 2026-12-09 |
-| [jsonlscan](https://github.com/phil65/jsonlscan)                   | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)             | 2026-12-07 |
-| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python           | 2026-12-06 |
-| [ghost-prompt](https://github.com/phil65/ghost-prompt)             | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion            | 2026-12-06 |
-| [anyvoice-rs](https://github.com/phil65/anyvoice-rs)               | Rust       | Fast async Rust Text-to-Speech library with CLI, napi-rs (Node/Bun/TS), and PyO3 (Python) bindings           | 2026-12-06 |
-| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry              | 2026-12-06 |
+| Project                                                | Language   | What it is                                                                                                                                                           | Created    |
+| ------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [repodeck](https://github.com/phil65/repodeck)         | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane                                                     | 2026-12-12 |
+| [browze-rs](https://github.com/phil65/browze-rs)       | Rust       | Unified async Rust API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-12 |
+| [shlens](https://github.com/phil65/shlens)             | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust, Python)                                                         | 2026-12-09 |
+| [jsonlscan](https://github.com/phil65/jsonlscan)       | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)                                                                     | 2026-12-07 |
+| [stdiorpc](https://github.com/phil65/stdiorpc)         | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                                                                   | 2026-12-06 |
+| [ghost-prompt](https://github.com/phil65/ghost-prompt) | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion                                                                    | 2026-12-06 |
 
 #### Recently worked on
 
-| Project                                            | Language | What it is                                                                                                     | Updated    |
-| -------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool](https://github.com/phil65/agentpool)   | Python   | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode     | 2026-12-12 |
-| [upathtools](https://github.com/phil65/upathtools) | Python   | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib         | 2026-12-12 |
-| [aclientp](https://github.com/phil65/aclientp)     | Python   | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema             | 2026-12-12 |
-| [evented](https://github.com/phil65/evented)       | Python   | Async event sources (file watching, webhooks, email, cron) with typed pydantic events and an event manager     | 2026-12-12 |
-| [schemez](https://github.com/phil65/schemez)       | Python   | Pydantic toolkit for function schemas, JSON Schema to model conversion, tool code generation and config models | 2026-12-12 |
-| [Searchly](https://github.com/phil65/Searchly)     | Python   | Unified async clients for web and news search APIs, built for AI agents                                        | 2026-12-12 |
+| Project                                                | Language   | What it is                                                                                                                        | Updated    |
+| ------------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [githarbor-rs](https://github.com/phil65/githarbor-rs) | Rust       | Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-13 |
+| [demoreel](https://github.com/phil65/demoreel)         | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen                         | 2026-12-13 |
+| [agentpool](https://github.com/phil65/agentpool)       | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                        | 2026-12-13 |
+| [acp-web](https://github.com/phil65/acp-web)           | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge              | 2026-12-13 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs) | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                             | 2026-12-13 |
+| [clapshim](https://github.com/phil65/clapshim)         | Rust       | Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)                             | 2026-12-13 |
 
 #### Inside agentpool
 
