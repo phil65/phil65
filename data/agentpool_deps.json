@@ -17,7 +17,6 @@
     "searchly",
     "slashed",
     "sublime-search",
-    "tokonomics",
     "upathtools",
     "yamling"
   ],
@@ -55,7 +54,6 @@
       "searchly",
       "slashed",
       "sublime-search",
-      "tokonomics",
       "upathtools",
       "yamling"
     ],
@@ -95,10 +93,6 @@
       "schemez"
     ],
     "searchly": [
-      "anyenv",
-      "schemez"
-    ],
-    "tokonomics": [
       "anyenv",
       "schemez"
     ],
