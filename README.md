@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                          | Language   | What it is                                                                                                      | Updated    |
-| ------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------- | ---------- |
-| [formcad](https://github.com/phil65/formcad)     | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                  | 2026-12-14 |
-| [acptui](https://github.com/phil65/acptui)       | Python     | Terminal UI for AI coding agents, built on ACP v2                                                               | 2026-12-14 |
-| [mknodes](https://github.com/phil65/mknodes)     | Python     | Build Markdown documentation in Python from composable, project-aware nodes                                     | 2026-12-14 |
-| [datacook](https://github.com/phil65/datacook)   | Python     | Qt desktop tool for pandas data analysis that records every transformation as replayable Python code            | 2026-12-14 |
-| [docler-rs](https://github.com/phil65/docler-rs) | Rust       | Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API | 2026-12-14 |
-| [agentpool](https://github.com/phil65/agentpool) | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode      | 2026-12-14 |
+| Project                                                  | Language   | What it is                                                                                                           | Updated    |
+| -------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [datacook](https://github.com/phil65/datacook)           | Python     | Qt desktop tool for pandas data analysis that records every transformation as replayable Python code                 | 2026-12-15 |
+| [copier-phil65](https://github.com/phil65/copier-phil65) | Jinja      | Copier template for my own projects                                                                                  | 2026-12-15 |
+| [PrettyQt](https://github.com/phil65/PrettyQt)           | Python     | Pythonic layer on top of PyQt6 / PySide6, with extra widgets, models and tooling                                     | 2026-12-15 |
+| [formcad](https://github.com/phil65/formcad)             | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                       | 2026-12-15 |
+| [agentpool](https://github.com/phil65/agentpool)         | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode           | 2026-12-15 |
+| [acp-web](https://github.com/phil65/acp-web)             | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge | 2026-12-15 |
 
 #### Inside agentpool
 

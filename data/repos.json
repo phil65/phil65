@@ -6,7 +6,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-19T01:28:14Z",
-    "pushed_at": "2026-12-12T23:53:43Z",
+    "pushed_at": "2026-12-14T22:12:38Z",
     "archived": false
   },
   {
@@ -16,7 +16,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T15:25:08Z",
-    "pushed_at": "2026-12-13T20:52:01Z",
+    "pushed_at": "2026-12-15T00:25:46Z",
     "archived": false
   },
   {
@@ -34,9 +34,9 @@
     "url": "https://github.com/phil65/agentpool",
     "description": "Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode",
     "language": "Python",
-    "stars": 207,
+    "stars": 206,
     "created_at": "2024-12-05T12:50:17Z",
-    "pushed_at": "2026-12-14T01:46:53Z",
+    "pushed_at": "2026-12-15T00:56:10Z",
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-03-04T02:29:09Z",
-    "pushed_at": "2026-12-11T16:44:27Z",
+    "pushed_at": "2026-12-14T22:26:26Z",
     "archived": false
   },
   {
@@ -116,7 +116,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2024-11-15T22:32:31Z",
-    "pushed_at": "2026-12-11T20:45:52Z",
+    "pushed_at": "2026-12-14T22:13:21Z",
     "archived": false
   },
   {
@@ -126,7 +126,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-03-15T02:01:52Z",
-    "pushed_at": "2026-12-12T23:54:02Z",
+    "pushed_at": "2026-12-14T22:13:41Z",
     "archived": false
   },
   {
@@ -186,7 +186,7 @@
     "language": "Jinja",
     "stars": 1,
     "created_at": "2024-11-04T08:54:22Z",
-    "pushed_at": "2026-12-13T21:14:57Z",
+    "pushed_at": "2026-12-15T05:48:04Z",
     "archived": false
   },
   {
@@ -216,7 +216,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-26T15:05:42Z",
-    "pushed_at": "2026-12-14T03:28:58Z",
+    "pushed_at": "2026-12-15T06:00:58Z",
     "archived": false
   },
   {
@@ -256,7 +256,7 @@
     "language": "Python",
     "stars": 5,
     "created_at": "2025-03-08T14:11:47Z",
-    "pushed_at": "2026-12-13T23:43:57Z",
+    "pushed_at": "2026-12-14T22:13:43Z",
     "archived": false
   },
   {
@@ -266,7 +266,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-02T20:27:58Z",
-    "pushed_at": "2026-12-14T03:21:50Z",
+    "pushed_at": "2026-12-14T22:05:37Z",
     "archived": false
   },
   {
@@ -306,7 +306,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T12:45:36Z",
-    "pushed_at": "2026-12-14T04:35:21Z",
+    "pushed_at": "2026-12-15T02:56:41Z",
     "archived": false
   },
   {
@@ -356,7 +356,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-06T20:43:05Z",
-    "pushed_at": "2026-12-07T06:10:55Z",
+    "pushed_at": "2026-12-14T06:12:31Z",
     "archived": false
   },
   {
@@ -504,7 +504,7 @@
     "url": "https://github.com/phil65/mkdocs-mknodes",
     "description": "A MkDocs plugin for MkNodes.",
     "language": "Python",
-    "stars": 3,
+    "stars": 2,
     "created_at": "2023-09-30T05:19:25Z",
     "pushed_at": "2026-11-25T04:15:53Z",
     "archived": true
@@ -526,7 +526,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2023-07-14T22:20:02Z",
-    "pushed_at": "2026-12-14T03:30:53Z",
+    "pushed_at": "2026-12-14T22:28:06Z",
     "archived": false
   },
   {
@@ -636,7 +636,7 @@
     "language": "Python",
     "stars": 38,
     "created_at": "2019-03-24T18:10:21Z",
-    "pushed_at": "2026-12-12T22:40:25Z",
+    "pushed_at": "2026-12-15T05:36:51Z",
     "archived": false
   },
   {
@@ -716,7 +716,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-12T23:45:26Z",
-    "pushed_at": "2026-12-14T01:41:44Z",
+    "pushed_at": "2026-12-15T02:31:54Z",
     "archived": false
   },
   {
@@ -746,7 +746,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-04-24T08:46:54Z",
-    "pushed_at": "2026-12-12T05:31:24Z",
+    "pushed_at": "2026-12-14T22:26:42Z",
     "archived": false
   },
   {
@@ -944,9 +944,9 @@
     "url": "https://github.com/phil65/shlens",
     "description": "See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)",
     "language": "Rust",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-13T23:22:23Z",
+    "pushed_at": "2026-12-15T05:35:06Z",
     "archived": false
   },
   {
@@ -966,7 +966,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2024-12-20T14:55:07Z",
-    "pushed_at": "2026-12-11T16:55:09Z",
+    "pushed_at": "2026-12-14T22:14:09Z",
     "archived": false
   },
   {
@@ -1066,7 +1066,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-02-15T19:00:16Z",
-    "pushed_at": "2026-12-14T00:57:10Z",
+    "pushed_at": "2026-12-14T22:27:10Z",
     "archived": false
   },
   {
