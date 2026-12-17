@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                          | Language   | What it is                                                                                                                                                           | Created    |
-| ------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [slopables](https://github.com/phil65/slopables) | TypeScript | A curated library of parametric CAD objects (from agent eval runs): source recipes in git, previews and STEP/GLB/3MF built in CI                                     | 2026-12-15 |
-| [repodeck](https://github.com/phil65/repodeck)   | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane                                                     | 2026-12-12 |
-| [browze-rs](https://github.com/phil65/browze-rs) | Rust       | Unified async Rust API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-12 |
-| [shlens](https://github.com/phil65/shlens)       | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)                                            | 2026-12-09 |
-| [jsonlscan](https://github.com/phil65/jsonlscan) | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)                                                                     | 2026-12-07 |
-| [stdiorpc](https://github.com/phil65/stdiorpc)   | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                                                                   | 2026-12-06 |
+| Project                                                          | Language   | What it is                                                                                                                                                           | Created    |
+| ---------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [contexter-gallery](https://github.com/phil65/contexter-gallery) | TypeScript | Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)                                                                                | 2026-12-17 |
+| [slopables](https://github.com/phil65/slopables)                 | TypeScript | A curated library of parametric CAD objects (from agent eval runs): source recipes in git, previews and STEP/GLB/3MF built in CI                                     | 2026-12-15 |
+| [repodeck](https://github.com/phil65/repodeck)                   | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane                                                     | 2026-12-12 |
+| [browze-rs](https://github.com/phil65/browze-rs)                 | Rust       | Unified async Rust API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-12 |
+| [shlens](https://github.com/phil65/shlens)                       | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)                                            | 2026-12-09 |
+| [jsonlscan](https://github.com/phil65/jsonlscan)                 | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)                                                                     | 2026-12-07 |
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-15 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-15 |
-| [acptui](https://github.com/phil65/acptui)                     | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-15 |
-| [aclientp](https://github.com/phil65/aclientp)                 | Python     | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema                               | 2026-12-15 |
-| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-15 |
-| [datacook](https://github.com/phil65/datacook)                 | Python     | Qt desktop tool for pandas data analysis that records every transformation as replayable Python code                             | 2026-12-15 |
+| Project                                        | Language | What it is                                                                                                   | Updated    |
+| ---------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| [aclientp](https://github.com/phil65/aclientp) | Python   | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema           | 2026-12-17 |
+| [anyenv](https://github.com/phil65/anyenv)     | Python   | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)        | 2026-12-17 |
+| [mknodes](https://github.com/phil65/mknodes)   | Python   | Build Markdown documentation in Python from composable, project-aware nodes                                  | 2026-12-17 |
+| [Searchly](https://github.com/phil65/Searchly) | Python   | Unified async clients for web and news search APIs, built for AI agents                                      | 2026-12-17 |
+| [Pycons](https://github.com/phil65/Pycons)     | Python   | Icon utilities: icon fonts (Font Awesome, Material Design & more), Iconify API, favicons and file-type icons | 2026-12-17 |
+| [exxec](https://github.com/phil65/exxec)       | Python   | Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes               | 2026-12-17 |
 
 #### Inside agentpool
 
