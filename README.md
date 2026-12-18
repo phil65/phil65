@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                        | Language | What it is                                                                                                   | Updated    |
-| ---------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
-| [aclientp](https://github.com/phil65/aclientp) | Python   | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema           | 2026-12-17 |
-| [anyenv](https://github.com/phil65/anyenv)     | Python   | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)        | 2026-12-17 |
-| [mknodes](https://github.com/phil65/mknodes)   | Python   | Build Markdown documentation in Python from composable, project-aware nodes                                  | 2026-12-17 |
-| [Searchly](https://github.com/phil65/Searchly) | Python   | Unified async clients for web and news search APIs, built for AI agents                                      | 2026-12-17 |
-| [Pycons](https://github.com/phil65/Pycons)     | Python   | Icon utilities: icon fonts (Font Awesome, Material Design & more), Iconify API, favicons and file-type icons | 2026-12-17 |
-| [exxec](https://github.com/phil65/exxec)       | Python   | Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes               | 2026-12-17 |
+| Project                                                            | Language   | What it is                                                                                                           | Updated    |
+| ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)             | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                | 2026-12-17 |
+| [formcad](https://github.com/phil65/formcad)                       | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                       | 2026-12-17 |
+| [demoreel](https://github.com/phil65/demoreel)                     | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen            | 2026-12-17 |
+| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                      | 2026-12-17 |
+| [acp-web](https://github.com/phil65/acp-web)                       | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge | 2026-12-17 |
+| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                   | 2026-12-17 |
 
 #### Inside agentpool
 
