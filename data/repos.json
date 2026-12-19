@@ -42,11 +42,11 @@
   {
     "name": "agentpool-rs",
     "url": "https://github.com/phil65/agentpool-rs",
-    "description": "Native Rust desktop ACP v2 client built with GPUI Kit",
+    "description": "Native Rust desktop ACP v2 client built with Rune",
     "language": "Rust",
     "stars": 2,
     "created_at": "2026-11-28T02:00:23Z",
-    "pushed_at": "2026-12-17T17:16:50Z",
+    "pushed_at": "2026-12-18T08:39:24Z",
     "archived": false
   },
   {
@@ -244,7 +244,7 @@
     "url": "https://github.com/phil65/demoreel",
     "description": "Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen",
     "language": "TypeScript",
-    "stars": 2,
+    "stars": 3,
     "created_at": "2026-11-22T18:34:41Z",
     "pushed_at": "2026-12-17T14:40:49Z",
     "archived": false
@@ -956,7 +956,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-17T13:43:00Z",
+    "pushed_at": "2026-12-19T02:59:00Z",
     "archived": false
   },
   {

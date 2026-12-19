@@ -41,7 +41,7 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                            | Language   | What it is                                                                                                           | Updated    |
 | ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)             | Rust       | Native Rust desktop ACP v2 client built with GPUI Kit                                                                | 2026-12-17 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)             | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                    | 2026-12-18 |
 | [formcad](https://github.com/phil65/formcad)                       | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                       | 2026-12-17 |
 | [demoreel](https://github.com/phil65/demoreel)                     | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen            | 2026-12-17 |
 | [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                      | 2026-12-17 |
