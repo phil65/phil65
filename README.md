@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                            | Language   | What it is                                                                                                           | Updated    |
-| ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)             | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                    | 2026-12-18 |
-| [formcad](https://github.com/phil65/formcad)                       | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                       | 2026-12-17 |
-| [demoreel](https://github.com/phil65/demoreel)                     | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen            | 2026-12-17 |
-| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                      | 2026-12-17 |
-| [acp-web](https://github.com/phil65/acp-web)                       | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge | 2026-12-17 |
-| [stdiorpc](https://github.com/phil65/stdiorpc)                     | Rust       | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python                   | 2026-12-17 |
+| Project                                                            | Language   | What it is                                                                                                                       | Updated    |
+| ------------------------------------------------------------------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [contexter-skills](https://github.com/phil65/contexter-skills)     | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-20 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)             | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-18 |
+| [formcad](https://github.com/phil65/formcad)                       | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-17 |
+| [demoreel](https://github.com/phil65/demoreel)                     | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen                        | 2026-12-17 |
+| [mcp-registry-index](https://github.com/phil65/mcp-registry-index) | TypeScript | Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry                                  | 2026-12-17 |
+| [acp-web](https://github.com/phil65/acp-web)                       | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-17 |
 
 #### Inside agentpool
 
