@@ -16,7 +16,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T15:25:08Z",
-    "pushed_at": "2026-12-17T14:37:40Z",
+    "pushed_at": "2026-12-21T06:19:18Z",
     "archived": false
   },
   {
@@ -34,7 +34,7 @@
     "url": "https://github.com/phil65/agentpool",
     "description": "Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode",
     "language": "Python",
-    "stars": 208,
+    "stars": 209,
     "created_at": "2024-12-05T12:50:17Z",
     "pushed_at": "2026-12-21T01:22:08Z",
     "archived": false
@@ -186,7 +186,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-28T03:08:03Z",
-    "pushed_at": "2026-12-21T03:07:24Z",
+    "pushed_at": "2026-12-21T13:47:25Z",
     "archived": false
   },
   {
@@ -366,7 +366,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-06T20:43:05Z",
-    "pushed_at": "2026-12-17T14:11:05Z",
+    "pushed_at": "2026-12-21T06:09:41Z",
     "archived": false
   },
   {
@@ -437,16 +437,6 @@
     "stars": 11,
     "created_at": "2016-04-28T19:46:06Z",
     "pushed_at": "2023-01-16T16:01:53Z",
-    "archived": false
-  },
-  {
-    "name": "LaptopLM",
-    "url": "https://github.com/phil65/LaptopLM",
-    "description": "A NotebookLM-style research notebook prototype",
-    "language": "TypeScript",
-    "stars": 0,
-    "created_at": "2026-12-01T14:38:40Z",
-    "pushed_at": "2026-12-09T12:25:01Z",
     "archived": false
   },
   {
@@ -546,7 +536,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-11-22T10:15:42Z",
-    "pushed_at": "2026-12-17T14:12:45Z",
+    "pushed_at": "2026-12-22T05:01:39Z",
     "archived": false
   },
   {

@@ -41,12 +41,12 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                        | Language   | What it is                                                                                                                       | Updated    |
 | -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [mmd-viz](https://github.com/phil65/mmd-viz)                   | TypeScript | Turn Mermaid diagrams into sleek, zero-JS animated SVGs (powered by Pele)                                                        | 2026-12-22 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-21 |
+| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-21 |
+| [ghost-prompt](https://github.com/phil65/ghost-prompt)         | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion                                | 2026-12-21 |
 | [docler-rs](https://github.com/phil65/docler-rs)               | Rust       | Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API                  | 2026-12-21 |
 | [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-21 |
-| [mkconvert](https://github.com/phil65/mkconvert)               | Rust       | One API for Python and Rust Markdown parsers with common options, plus HTML-to-Markdown conversion                               | 2026-12-21 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-21 |
-| [mknodes](https://github.com/phil65/mknodes)                   | Python     | Build Markdown documentation in Python from composable, project-aware nodes                                                      | 2026-12-21 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-21 |
 
 #### Inside agentpool
 
