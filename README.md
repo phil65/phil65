@@ -30,23 +30,23 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                          | Language   | What it is                                                                                                                                                           | Created    |
 | ---------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [acp-blood](https://github.com/phil65/acp-blood)                 | Python     | Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients                                                                                | 2026-12-23 |
 | [contexter-gallery](https://github.com/phil65/contexter-gallery) | TypeScript | Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)                                                                                | 2026-12-17 |
 | [slopables](https://github.com/phil65/slopables)                 | TypeScript | A curated library of parametric CAD objects (from agent eval runs): source recipes in git, previews and STEP/GLB/3MF built in CI                                     | 2026-12-15 |
 | [repodeck](https://github.com/phil65/repodeck)                   | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane                                                     | 2026-12-12 |
 | [browze-rs](https://github.com/phil65/browze-rs)                 | Rust       | Unified async Rust API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-12 |
 | [shlens](https://github.com/phil65/shlens)                       | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)                                            | 2026-12-09 |
-| [jsonlscan](https://github.com/phil65/jsonlscan)                 | Rust       | Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)                                                                     | 2026-12-07 |
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [mmd-viz](https://github.com/phil65/mmd-viz)                   | TypeScript | Turn Mermaid diagrams into sleek, zero-JS animated SVGs (powered by Pele)                                                        | 2026-12-22 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-21 |
-| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-21 |
-| [ghost-prompt](https://github.com/phil65/ghost-prompt)         | TypeScript | Zero-dependency core for in-browser WebGPU & local-LLM ghost-text prompt and prose autocompletion                                | 2026-12-21 |
-| [docler-rs](https://github.com/phil65/docler-rs)               | Rust       | Document converters (local + remote OCR) to Markdown with real page boundaries, in Rust: library, CLI, HTTP API                  | 2026-12-21 |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-21 |
+| Project                                                        | Language | What it is                                                                                                                       | Updated    |
+| -------------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | Python   | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-23 |
+| [codexed](https://github.com/phil65/codexed)                   | Python   | Async, typed Python client for the OpenAI Codex app-server JSON-RPC protocol                                                     | 2026-12-23 |
+| [pyt3client](https://github.com/phil65/pyt3client)             | Python   | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                                                      | 2026-12-23 |
+| [acptui](https://github.com/phil65/acptui)                     | Python   | Terminal UI for AI coding agents, built on ACP v2                                                                                | 2026-12-23 |
+| [mknodes](https://github.com/phil65/mknodes)                   | Python   | Build Markdown documentation in Python from composable, project-aware nodes                                                      | 2026-12-23 |
+| [jinjarope](https://github.com/phil65/jinjarope)               | Python   | Jinja2 utilities, loaders & fsspec integration                                                                                   | 2026-12-23 |
 
 #### Inside agentpool
 
