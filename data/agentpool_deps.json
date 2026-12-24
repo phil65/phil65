@@ -6,7 +6,6 @@
     "clawd-code-sdk",
     "codexed",
     "docler-rs",
-    "evented",
     "exxec",
     "jinjarope",
     "jsonlscan",
@@ -43,7 +42,6 @@
       "clawd-code-sdk",
       "codexed",
       "docler-rs",
-      "evented",
       "exxec",
       "jinjarope",
       "jsonlscan",
@@ -64,11 +62,6 @@
     "codexed": [
       "anyenv",
       "stdiorpc"
-    ],
-    "evented": [
-      "anyenv",
-      "jinjarope",
-      "schemez"
     ],
     "exxec": [
       "anyenv",

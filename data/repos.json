@@ -6,7 +6,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-19T01:28:14Z",
-    "pushed_at": "2026-12-23T05:07:06Z",
+    "pushed_at": "2026-12-23T13:46:05Z",
     "archived": false
   },
   {
@@ -14,9 +14,9 @@
     "url": "https://github.com/phil65/acp-blood",
     "description": "Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients",
     "language": "Python",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-23T06:01:36Z",
-    "pushed_at": "2026-12-23T06:01:41Z",
+    "pushed_at": "2026-12-24T00:03:07Z",
     "archived": false
   },
   {
@@ -36,7 +36,17 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-23T14:10:36Z",
-    "pushed_at": "2026-12-23T05:08:37Z",
+    "pushed_at": "2026-12-23T13:49:52Z",
+    "archived": false
+  },
+  {
+    "name": "agentblood",
+    "url": "https://github.com/phil65/agentblood",
+    "description": "Desktop client for ACP agents, written in Blood",
+    "language": "Shell",
+    "stars": 1,
+    "created_at": "2026-12-23T09:34:20Z",
+    "pushed_at": "2026-12-24T00:04:39Z",
     "archived": false
   },
   {
@@ -46,7 +56,7 @@
     "language": "Python",
     "stars": 209,
     "created_at": "2024-12-05T12:50:17Z",
-    "pushed_at": "2026-12-23T04:34:04Z",
+    "pushed_at": "2026-12-23T16:00:34Z",
     "archived": false
   },
   {
@@ -56,7 +66,7 @@
     "language": "Rust",
     "stars": 2,
     "created_at": "2026-11-28T02:00:23Z",
-    "pushed_at": "2026-12-18T08:39:24Z",
+    "pushed_at": "2026-12-23T10:19:16Z",
     "archived": false
   },
   {
@@ -66,7 +76,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-03-04T02:29:09Z",
-    "pushed_at": "2026-12-23T05:04:08Z",
+    "pushed_at": "2026-12-23T13:46:34Z",
     "archived": false
   },
   {
@@ -84,9 +94,9 @@
     "url": "https://github.com/phil65/anyvoice-rs",
     "description": "Fast async Rust Text-to-Speech library with CLI, napi-rs (Node/Bun/TS), and PyO3 (Python) bindings",
     "language": "Rust",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-06T20:20:06Z",
-    "pushed_at": "2026-12-21T00:14:23Z",
+    "pushed_at": "2026-12-23T07:39:58Z",
     "archived": false
   },
   {
@@ -94,9 +104,9 @@
     "url": "https://github.com/phil65/browze-rs",
     "description": "Unified async Rust API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server",
     "language": "Rust",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-12T19:55:21Z",
-    "pushed_at": "2026-12-23T04:49:29Z",
+    "pushed_at": "2026-12-23T08:13:38Z",
     "archived": false
   },
   {
@@ -116,7 +126,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T14:19:21Z",
-    "pushed_at": "2026-12-17T12:52:09Z",
+    "pushed_at": "2026-12-23T07:39:58Z",
     "archived": false
   },
   {
@@ -126,7 +136,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2024-11-15T22:32:31Z",
-    "pushed_at": "2026-12-23T05:03:44Z",
+    "pushed_at": "2026-12-23T13:46:42Z",
     "archived": false
   },
   {
@@ -136,7 +146,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-03-15T02:01:52Z",
-    "pushed_at": "2026-12-23T05:32:57Z",
+    "pushed_at": "2026-12-23T13:46:59Z",
     "archived": false
   },
   {
@@ -196,7 +206,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-28T03:08:03Z",
-    "pushed_at": "2026-12-23T05:45:28Z",
+    "pushed_at": "2026-12-24T01:45:55Z",
     "archived": false
   },
   {
@@ -206,7 +216,7 @@
     "language": "Jinja",
     "stars": 1,
     "created_at": "2024-11-04T08:54:22Z",
-    "pushed_at": "2026-12-23T04:22:26Z",
+    "pushed_at": "2026-12-23T13:34:12Z",
     "archived": false
   },
   {
@@ -236,7 +246,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-26T15:05:42Z",
-    "pushed_at": "2026-12-23T05:07:02Z",
+    "pushed_at": "2026-12-23T13:46:51Z",
     "archived": false
   },
   {
@@ -276,7 +286,7 @@
     "language": "Python",
     "stars": 5,
     "created_at": "2025-03-08T14:11:47Z",
-    "pushed_at": "2026-12-23T05:07:04Z",
+    "pushed_at": "2026-12-23T13:46:54Z",
     "archived": false
   },
   {
@@ -286,7 +296,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-02T20:27:58Z",
-    "pushed_at": "2026-12-21T05:25:45Z",
+    "pushed_at": "2026-12-23T08:11:00Z",
     "archived": false
   },
   {
@@ -296,18 +306,18 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2024-11-09T15:51:53Z",
-    "pushed_at": "2026-12-23T05:03:56Z",
+    "pushed_at": "2026-12-23T13:47:15Z",
     "archived": false
   },
   {
     "name": "evented",
     "url": "https://github.com/phil65/evented",
-    "description": "Async event sources (file watching, webhooks, email, cron) with typed pydantic events and an event manager",
+    "description": "No longer maintained: agentpool has its own triggers, events from outside come as MCP events. (Async event sources with typed pydantic events)",
     "language": "Python",
     "stars": 2,
     "created_at": "2025-10-14T01:11:27Z",
-    "pushed_at": "2026-12-23T05:04:03Z",
-    "archived": false
+    "pushed_at": "2026-12-23T15:57:01Z",
+    "archived": true
   },
   {
     "name": "exxec",
@@ -316,7 +326,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-12-11T07:45:40Z",
-    "pushed_at": "2026-12-23T05:06:40Z",
+    "pushed_at": "2026-12-23T14:01:01Z",
     "archived": false
   },
   {
@@ -326,7 +336,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T12:45:36Z",
-    "pushed_at": "2026-12-23T03:23:19Z",
+    "pushed_at": "2026-12-24T01:03:53Z",
     "archived": false
   },
   {
@@ -336,7 +346,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-11-22T15:13:59Z",
-    "pushed_at": "2026-12-23T05:06:26Z",
+    "pushed_at": "2026-12-23T13:49:33Z",
     "archived": false
   },
   {
@@ -396,7 +406,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T04:10:48Z",
-    "pushed_at": "2026-12-17T11:44:39Z",
+    "pushed_at": "2026-12-23T11:34:14Z",
     "archived": false
   },
   {
@@ -406,7 +416,7 @@
     "language": "Python",
     "stars": 27,
     "created_at": "2019-01-06T14:12:37Z",
-    "pushed_at": "2026-12-23T05:05:45Z",
+    "pushed_at": "2026-12-23T13:47:33Z",
     "archived": false
   },
   {
@@ -416,7 +426,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2023-11-03T15:31:02Z",
-    "pushed_at": "2026-12-23T05:07:08Z",
+    "pushed_at": "2026-12-23T13:47:36Z",
     "archived": false
   },
   {
@@ -424,9 +434,9 @@
     "url": "https://github.com/phil65/jsonlscan",
     "description": "Parallel filter, projection and aggregation over JSON Lines files (Rust core, Python, Node, CLI)",
     "language": "Rust",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-07T02:12:32Z",
-    "pushed_at": "2026-12-21T05:20:03Z",
+    "pushed_at": "2026-12-23T07:39:58Z",
     "archived": false
   },
   {
@@ -470,6 +480,16 @@
     "archived": true
   },
   {
+    "name": "mcp-blood",
+    "url": "https://github.com/phil65/mcp-blood",
+    "description": "Model Context Protocol (MCP) servers and clients for the Blood language",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-12-23T07:42:54Z",
+    "pushed_at": "2026-12-24T00:03:08Z",
+    "archived": false
+  },
+  {
     "name": "mcp-registry-index",
     "url": "https://github.com/phil65/mcp-registry-index",
     "description": "Zero-dependency hybrid search client and daily GitHub Pages index for the official MCP Registry",
@@ -506,7 +526,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-05-09T06:38:37Z",
-    "pushed_at": "2026-12-21T05:16:55Z",
+    "pushed_at": "2026-12-23T07:36:42Z",
     "archived": false
   },
   {
@@ -536,7 +556,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2023-07-14T22:20:02Z",
-    "pushed_at": "2026-12-23T05:08:31Z",
+    "pushed_at": "2026-12-23T14:12:56Z",
     "archived": false
   },
   {
@@ -570,6 +590,16 @@
     "archived": true
   },
   {
+    "name": "oxmodel",
+    "url": "https://github.com/phil65/oxmodel",
+    "description": "Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2026-12-23T07:29:34Z",
+    "pushed_at": "2026-12-23T12:29:35Z",
+    "archived": false
+  },
+  {
     "name": "pandastools",
     "url": "https://github.com/phil65/pandastools",
     "description": "Pandas helper functions",
@@ -596,7 +626,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-30T14:13:16Z",
-    "pushed_at": "2026-12-23T05:04:19Z",
+    "pushed_at": "2026-12-23T13:48:48Z",
     "archived": false
   },
   {
@@ -644,9 +674,9 @@
     "url": "https://github.com/phil65/PrettyQt",
     "description": "Pythonic layer on top of PyQt6 / PySide6, with extra widgets, models and tooling",
     "language": "Python",
-    "stars": 38,
+    "stars": 39,
     "created_at": "2019-03-24T18:10:21Z",
-    "pushed_at": "2026-12-23T05:07:04Z",
+    "pushed_at": "2026-12-23T13:48:52Z",
     "archived": false
   },
   {
@@ -656,7 +686,7 @@
     "language": "Python",
     "stars": 5,
     "created_at": "2024-12-09T23:13:29Z",
-    "pushed_at": "2026-12-23T05:04:22Z",
+    "pushed_at": "2026-12-23T13:49:05Z",
     "archived": false
   },
   {
@@ -686,7 +716,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2025-03-01T09:48:29Z",
-    "pushed_at": "2026-12-23T05:04:19Z",
+    "pushed_at": "2026-12-23T13:49:11Z",
     "archived": false
   },
   {
@@ -696,7 +726,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-22T05:36:48Z",
-    "pushed_at": "2026-12-23T05:11:39Z",
+    "pushed_at": "2026-12-23T13:49:19Z",
     "archived": false
   },
   {
@@ -726,7 +756,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-12T23:45:26Z",
-    "pushed_at": "2026-12-23T03:28:29Z",
+    "pushed_at": "2026-12-23T09:04:22Z",
     "archived": false
   },
   {
@@ -756,7 +786,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-04-24T08:46:54Z",
-    "pushed_at": "2026-12-23T05:04:11Z",
+    "pushed_at": "2026-12-23T13:49:34Z",
     "archived": false
   },
   {
@@ -936,7 +966,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2025-03-20T02:57:12Z",
-    "pushed_at": "2026-12-23T05:04:34Z",
+    "pushed_at": "2026-12-23T13:49:31Z",
     "archived": false
   },
   {
@@ -956,7 +986,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-19T02:59:00Z",
+    "pushed_at": "2026-12-23T10:14:52Z",
     "archived": false
   },
   {
@@ -976,7 +1006,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2024-12-20T14:55:07Z",
-    "pushed_at": "2026-12-23T05:04:29Z",
+    "pushed_at": "2026-12-23T15:50:56Z",
     "archived": false
   },
   {
@@ -994,9 +1024,9 @@
     "url": "https://github.com/phil65/stdiorpc",
     "description": "Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python",
     "language": "Rust",
-    "stars": 0,
+    "stars": 1,
     "created_at": "2026-12-06T22:52:42Z",
-    "pushed_at": "2026-12-17T14:34:22Z",
+    "pushed_at": "2026-12-23T12:56:24Z",
     "archived": false
   },
   {
@@ -1086,7 +1116,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-02-15T19:00:16Z",
-    "pushed_at": "2026-12-23T05:05:01Z",
+    "pushed_at": "2026-12-23T13:49:59Z",
     "archived": false
   },
   {
@@ -1106,7 +1136,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2024-11-04T04:14:17Z",
-    "pushed_at": "2026-12-23T05:05:39Z",
+    "pushed_at": "2026-12-23T13:46:48Z",
     "archived": false
   },
   {
