@@ -6,7 +6,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-19T01:28:14Z",
-    "pushed_at": "2026-12-23T13:46:05Z",
+    "pushed_at": "2026-12-25T02:40:21Z",
     "archived": false
   },
   {
@@ -16,7 +16,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-12-23T06:01:36Z",
-    "pushed_at": "2026-12-24T00:03:07Z",
+    "pushed_at": "2026-12-25T00:31:25Z",
     "archived": false
   },
   {
@@ -26,7 +26,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T15:25:08Z",
-    "pushed_at": "2026-12-23T03:11:48Z",
+    "pushed_at": "2026-12-25T02:53:20Z",
     "archived": false
   },
   {
@@ -34,9 +34,9 @@
     "url": "https://github.com/phil65/acptui",
     "description": "Terminal UI for AI coding agents, built on ACP v2",
     "language": "Python",
-    "stars": 1,
+    "stars": 2,
     "created_at": "2026-11-23T14:10:36Z",
-    "pushed_at": "2026-12-23T13:49:52Z",
+    "pushed_at": "2026-12-25T05:13:51Z",
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     "language": "Python",
     "stars": 209,
     "created_at": "2024-12-05T12:50:17Z",
-    "pushed_at": "2026-12-23T16:00:34Z",
+    "pushed_at": "2026-12-25T02:28:33Z",
     "archived": false
   },
   {
@@ -66,7 +66,7 @@
     "language": "Rust",
     "stars": 2,
     "created_at": "2026-11-28T02:00:23Z",
-    "pushed_at": "2026-12-23T10:19:16Z",
+    "pushed_at": "2026-12-25T03:19:18Z",
     "archived": false
   },
   {
@@ -76,7 +76,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-03-04T02:29:09Z",
-    "pushed_at": "2026-12-23T13:46:34Z",
+    "pushed_at": "2026-12-25T04:37:19Z",
     "archived": false
   },
   {
@@ -106,7 +106,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-12T19:55:21Z",
-    "pushed_at": "2026-12-23T08:13:38Z",
+    "pushed_at": "2026-12-25T02:03:06Z",
     "archived": false
   },
   {
@@ -136,7 +136,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2024-11-15T22:32:31Z",
-    "pushed_at": "2026-12-23T13:46:42Z",
+    "pushed_at": "2026-12-25T05:51:29Z",
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-03-15T02:01:52Z",
-    "pushed_at": "2026-12-23T13:46:59Z",
+    "pushed_at": "2026-12-25T03:01:50Z",
     "archived": false
   },
   {
@@ -206,7 +206,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-28T03:08:03Z",
-    "pushed_at": "2026-12-24T01:45:55Z",
+    "pushed_at": "2026-12-24T11:17:59Z",
     "archived": false
   },
   {
@@ -216,7 +216,7 @@
     "language": "Jinja",
     "stars": 1,
     "created_at": "2024-11-04T08:54:22Z",
-    "pushed_at": "2026-12-23T13:34:12Z",
+    "pushed_at": "2026-12-25T04:36:34Z",
     "archived": false
   },
   {
@@ -286,7 +286,7 @@
     "language": "Python",
     "stars": 5,
     "created_at": "2025-03-08T14:11:47Z",
-    "pushed_at": "2026-12-23T13:46:54Z",
+    "pushed_at": "2026-12-25T03:01:52Z",
     "archived": false
   },
   {
@@ -306,7 +306,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2024-11-09T15:51:53Z",
-    "pushed_at": "2026-12-23T13:47:15Z",
+    "pushed_at": "2026-12-25T01:14:24Z",
     "archived": false
   },
   {
@@ -326,7 +326,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-12-11T07:45:40Z",
-    "pushed_at": "2026-12-23T14:01:01Z",
+    "pushed_at": "2026-12-24T22:57:44Z",
     "archived": false
   },
   {
@@ -386,7 +386,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-06T20:43:05Z",
-    "pushed_at": "2026-12-23T04:34:22Z",
+    "pushed_at": "2026-12-25T02:03:22Z",
     "archived": false
   },
   {
@@ -406,7 +406,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T04:10:48Z",
-    "pushed_at": "2026-12-23T11:34:14Z",
+    "pushed_at": "2026-12-24T16:04:53Z",
     "archived": false
   },
   {
@@ -426,7 +426,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2023-11-03T15:31:02Z",
-    "pushed_at": "2026-12-23T13:47:36Z",
+    "pushed_at": "2026-12-25T05:14:10Z",
     "archived": false
   },
   {
@@ -436,7 +436,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-07T02:12:32Z",
-    "pushed_at": "2026-12-23T07:39:58Z",
+    "pushed_at": "2026-12-25T01:49:08Z",
     "archived": false
   },
   {
@@ -486,7 +486,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-12-23T07:42:54Z",
-    "pushed_at": "2026-12-24T00:03:08Z",
+    "pushed_at": "2026-12-25T00:31:18Z",
     "archived": false
   },
   {
@@ -526,7 +526,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-05-09T06:38:37Z",
-    "pushed_at": "2026-12-23T07:36:42Z",
+    "pushed_at": "2026-12-25T01:49:34Z",
     "archived": false
   },
   {
@@ -556,7 +556,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2023-07-14T22:20:02Z",
-    "pushed_at": "2026-12-23T14:12:56Z",
+    "pushed_at": "2026-12-25T04:44:04Z",
     "archived": false
   },
   {
@@ -676,7 +676,7 @@
     "language": "Python",
     "stars": 39,
     "created_at": "2019-03-24T18:10:21Z",
-    "pushed_at": "2026-12-23T13:48:52Z",
+    "pushed_at": "2026-12-25T03:59:48Z",
     "archived": false
   },
   {
@@ -686,7 +686,7 @@
     "language": "Python",
     "stars": 5,
     "created_at": "2024-12-09T23:13:29Z",
-    "pushed_at": "2026-12-23T13:49:05Z",
+    "pushed_at": "2026-12-25T05:14:04Z",
     "archived": false
   },
   {
@@ -716,7 +716,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2025-03-01T09:48:29Z",
-    "pushed_at": "2026-12-23T13:49:11Z",
+    "pushed_at": "2026-12-25T01:28:32Z",
     "archived": false
   },
   {
@@ -756,7 +756,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-12T23:45:26Z",
-    "pushed_at": "2026-12-23T09:04:22Z",
+    "pushed_at": "2026-12-25T04:44:08Z",
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     "language": "Python",
     "stars": 3,
     "created_at": "2025-04-24T08:46:54Z",
-    "pushed_at": "2026-12-23T13:49:34Z",
+    "pushed_at": "2026-12-25T04:37:17Z",
     "archived": false
   },
   {
@@ -986,7 +986,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-23T10:14:52Z",
+    "pushed_at": "2026-12-25T01:38:18Z",
     "archived": false
   },
   {
@@ -1006,7 +1006,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2024-12-20T14:55:07Z",
-    "pushed_at": "2026-12-23T15:50:56Z",
+    "pushed_at": "2026-12-25T03:33:47Z",
     "archived": false
   },
   {
@@ -1026,7 +1026,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T22:52:42Z",
-    "pushed_at": "2026-12-23T12:56:24Z",
+    "pushed_at": "2026-12-25T04:37:22Z",
     "archived": false
   },
   {
@@ -1046,7 +1046,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-03-02T17:12:46Z",
-    "pushed_at": "2026-12-14T00:35:38Z",
+    "pushed_at": "2026-12-25T05:43:38Z",
     "archived": false
   },
   {
@@ -1116,7 +1116,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-02-15T19:00:16Z",
-    "pushed_at": "2026-12-23T13:49:59Z",
+    "pushed_at": "2026-12-24T11:08:28Z",
     "archived": false
   },
   {
@@ -1136,7 +1136,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2024-11-04T04:14:17Z",
-    "pushed_at": "2026-12-23T13:46:48Z",
+    "pushed_at": "2026-12-25T03:33:52Z",
     "archived": false
   },
   {

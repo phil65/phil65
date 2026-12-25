@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | Python     | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-24 |
-| [formcad](https://github.com/phil65/formcad)                   | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                                                   | 2026-12-24 |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-23 |
-| [slashed](https://github.com/phil65/slashed)                   | Python     | Async slash commands with typed arguments and autocompletion for Textual and prompt_toolkit                                      | 2026-12-23 |
-| [mknodes](https://github.com/phil65/mknodes)                   | Python     | Build Markdown documentation in Python from composable, project-aware nodes                                                      | 2026-12-23 |
-| [exxec](https://github.com/phil65/exxec)                       | Python     | Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes                                   | 2026-12-23 |
+| Project                                                    | Language   | What it is                                                                                                       | Updated    |
+| ---------------------------------------------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------- | ---------- |
+| [clinspector](https://github.com/phil65/clinspector)       | Python     | Introspect Python CLI apps (Typer, Click, Cleo, Cappa, Cyclopts, argparse) into structured data                  | 2026-12-25 |
+| [sublime-search](https://github.com/phil65/sublime-search) | Rust       | Fast Rust-powered fuzzy matching, fuzzy search-and-replace and locationless diff application for Python          | 2026-12-25 |
+| [jinjarope](https://github.com/phil65/jinjarope)           | Python     | Jinja2 utilities, loaders & fsspec integration                                                                   | 2026-12-25 |
+| [promptantic](https://github.com/phil65/promptantic)       | Python     | Terminal forms for JSON Schemas and Python types (Textual or prompt-toolkit)                                     | 2026-12-25 |
+| [acptui](https://github.com/phil65/acptui)                 | Python     | Terminal UI for AI coding agents, built on ACP v2                                                                | 2026-12-25 |
+| [repodeck](https://github.com/phil65/repodeck)             | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane | 2026-12-25 |
 
 #### Inside agentpool
 
