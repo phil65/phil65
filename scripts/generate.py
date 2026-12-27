@@ -379,7 +379,7 @@ def select_repos(
     candidates = [
         r for r in repos if not r.get("archived") and str(r["name"]) not in exclude
     ]
-    candidates.sort(key=lambda r: str(r[sort_by]), reverse=True)
+    candidates.sort(key=lambda r: str(r.get(sort_by) or ""), reverse=True)
     return candidates[:limit]
 
 
@@ -391,7 +391,7 @@ def repo_table(
             "Project": f"[{r['name']}]({r['url']})",
             "Language": str(r.get("language") or ""),
             "What it is": str(r.get("description") or "").replace("|", "\\|"),
-            date_label: str(r[date_field])[:10],
+            date_label: str(r.get(date_field) or "")[:10],
         }
         for r in repos
     ]
@@ -470,8 +470,8 @@ def fetch_repos() -> list[dict[str, object]]:
                     "description": (repo.get("description") or "").strip(),
                     "language": repo.get("language") or "",
                     "stars": repo["stargazers_count"],
-                    "created_at": repo["created_at"],
-                    "pushed_at": repo["pushed_at"],
+                    "created_at": repo.get("created_at") or "",
+                    "pushed_at": repo.get("pushed_at") or "",
                     "archived": bool(repo.get("archived")),
                 }
             )
@@ -483,54 +483,106 @@ def norm_pkg(name: str) -> str:
     return name.lower().replace("_", "-")
 
 
-def fetch_lock_deps(
-    lock_url: str, root_pkg: str, own_packages: set[str]
+def parse_lock_deps(
+    lock: dict, root_pkg: str, own_packages: set[str]
 ) -> dict[str, object]:
-    """Fetch a uv.lock and extract the dependency subgraph restricted to own_packages."""
-    req = urllib.request.Request(lock_url, headers={"User-Agent": "profile-generator"})
-    with urllib.request.urlopen(req) as r:
-        lock = tomllib.loads(r.read().decode())
+    """Extract the dependency subgraph of root_pkg restricted to own_packages."""
     pkgs = {norm_pkg(p["name"]): p for p in lock.get("package", [])}
     root_norm = norm_pkg(root_pkg)
     root = pkgs[root_norm]
 
-    def dep_names(items: list[dict[str, object]]) -> set[str]:
-        return {norm_pkg(str(d["name"])) for d in items}
+    def dep_specs(items: list[dict]) -> list[tuple[str, tuple[str, ...]]]:
+        specs: list[tuple[str, tuple[str, ...]]] = []
+        for d in items:
+            name = norm_pkg(str(d["name"]))
+            raw_extra = d.get("extra") or []
+            extras = (
+                (norm_pkg(raw_extra),)
+                if isinstance(raw_extra, str)
+                else tuple(norm_pkg(str(e)) for e in raw_extra)
+            )
+            specs.append((name, extras))
+        return specs
 
-    direct = dep_names(root.get("dependencies", [])) & own_packages
-    optional = (
-        {
-            d
-            for items in root.get("optional-dependencies", {}).values()
-            for d in dep_names(items)
-        }
-        & own_packages
-    ) - direct
-    docs_direct = (
-        dep_names(root.get("dev-dependencies", {}).get("docs", [])) & own_packages
-    )
+    def pkg_dep_items(pkg: dict, extra: str | None) -> list[dict]:
+        if extra is None:
+            return pkg.get("dependencies", [])
+        for key, items in pkg.get("optional-dependencies", {}).items():
+            if norm_pkg(key) == extra:
+                return items
+        return []
+
+    direct_specs = [
+        (name, extras)
+        for name, extras in dep_specs(root.get("dependencies", []))
+        if name in own_packages and name != root_norm
+    ]
+    optional_specs = [
+        (name, extras)
+        for items in root.get("optional-dependencies", {}).values()
+        for name, extras in dep_specs(items)
+        if name in own_packages and name != root_norm
+    ]
+    docs_specs = [
+        (name, extras)
+        for name, extras in dep_specs(root.get("dev-dependencies", {}).get("docs", []))
+        if name in own_packages and name != root_norm
+    ]
+
+    direct = {name for name, _ in direct_specs}
+    optional = {name for name, _ in optional_specs} - direct
+    docs_direct = {name for name, _ in docs_specs}
 
     runtime = set(direct | optional)
-    queue = list(runtime)
-    edges: dict[str, list[str]] = {root_norm: sorted(direct | optional)}
+    edge_sets: dict[str, set[str]] = {root_norm: set(direct | optional)}
+    queue: list[tuple[str, str | None]] = []
+    visited: set[tuple[str, str | None]] = set()
+
+    def enqueue(pkg: str, extras: tuple[str, ...]) -> None:
+        for state in [(pkg, None), *((pkg, ex) for ex in extras)]:
+            if state not in visited:
+                visited.add(state)
+                queue.append(state)
+
+    for name, extras in [*direct_specs, *optional_specs]:
+        enqueue(name, extras)
+
     while queue:
-        cur = queue.pop()
+        cur, extra = queue.pop()
         if cur not in pkgs:
             continue
-        ds = (dep_names(pkgs[cur].get("dependencies", [])) & own_packages) - {cur}
-        if ds:
-            edges[cur] = sorted(ds)
-        for d in ds:
-            if d not in runtime:
-                runtime.add(d)
-                queue.append(d)
+        for dep, dep_extras in dep_specs(pkg_dep_items(pkgs[cur], extra)):
+            if dep not in own_packages or dep == root_norm:
+                continue
+            if dep != cur:
+                edge_sets.setdefault(cur, set()).add(dep)
+                runtime.add(dep)
+            enqueue(dep, dep_extras)
 
     docs_only = sorted(docs_direct - runtime)
+    docs_extras: dict[str, set[str]] = {}
+    for name, extras in docs_specs:
+        docs_extras.setdefault(name, set()).update(extras)
     for cur in docs_only:
-        if cur in pkgs:
-            ds = (dep_names(pkgs[cur].get("dependencies", [])) & own_packages) - {cur}
-            if ds:
-                edges[cur] = sorted(ds)
+        if cur not in pkgs:
+            continue
+        cur_queue: list[str | None] = [None, *docs_extras.get(cur, ())]
+        cur_visited: set[str | None] = set(cur_queue)
+        ds: set[str] = set()
+        while cur_queue:
+            extra = cur_queue.pop()
+            for dep, dep_extras in dep_specs(pkg_dep_items(pkgs[cur], extra)):
+                if dep not in own_packages:
+                    continue
+                if dep == cur:
+                    for ex in dep_extras:
+                        if ex not in cur_visited:
+                            cur_visited.add(ex)
+                            cur_queue.append(ex)
+                else:
+                    ds.add(dep)
+        if ds:
+            edge_sets.setdefault(cur, set()).update(ds)
 
     return {
         "root": root_norm,
@@ -538,8 +590,20 @@ def fetch_lock_deps(
         "optional": sorted(optional),
         "transitive": sorted(runtime - direct - optional),
         "docs": docs_only,
-        "edges": dict(sorted(edges.items())),
+        "edges": {
+            k: sorted(v) for k, v in sorted(edge_sets.items()) if k == root_norm or v
+        },
     }
+
+
+def fetch_lock_deps(
+    lock_url: str, root_pkg: str, own_packages: set[str]
+) -> dict[str, object]:
+    """Fetch a uv.lock and extract the dependency subgraph restricted to own_packages."""
+    req = urllib.request.Request(lock_url, headers={"User-Agent": "profile-generator"})
+    with urllib.request.urlopen(req) as r:
+        lock = tomllib.loads(r.read().decode())
+    return parse_lock_deps(lock, root_pkg, own_packages)
 
 
 def resolve_agentpool_cfg(cfg: dict, deps: dict[str, object]) -> dict:
