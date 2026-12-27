@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                                          | Language   | What it is                                                                                                                       | Created    |
-| ---------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentblood](https://github.com/phil65/agentblood)               | Shell      | Desktop client for ACP agents, written in Blood                                                                                  | 2026-12-23 |
-| [mcp-blood](https://github.com/phil65/mcp-blood)                 | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                                          | 2026-12-23 |
-| [oxmodel](https://github.com/phil65/oxmodel)                     | Rust       | Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)                                                         | 2026-12-23 |
-| [acp-blood](https://github.com/phil65/acp-blood)                 | Python     | Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients                                            | 2026-12-23 |
-| [contexter-gallery](https://github.com/phil65/contexter-gallery) | TypeScript | Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)                                            | 2026-12-17 |
-| [slopables](https://github.com/phil65/slopables)                 | TypeScript | A curated library of parametric CAD objects (from agent eval runs): source recipes in git, previews and STEP/GLB/3MF built in CI | 2026-12-15 |
+| Project                                            | Language   | What it is                                                                                                   | Created    |
+| -------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| [tracestore](https://github.com/phil65/tracestore) | Rust       | Fast readers for the conversations coding agents keep on disk: Claude Code, Zed (Rust core, Python)          | 2026-12-27 |
+| [formhouse](https://github.com/phil65/formhouse)   | TypeScript | Houses as data: rooms, roofs, stairs, furniture and cables, checked, built in three.js and changed by agents | 2026-12-26 |
+| [agentblood](https://github.com/phil65/agentblood) | Shell      | Desktop client for ACP agents, written in Blood                                                              | 2026-12-23 |
+| [mcp-blood](https://github.com/phil65/mcp-blood)   | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                      | 2026-12-23 |
+| [oxmodel](https://github.com/phil65/oxmodel)       | Rust       | Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)                                     | 2026-12-23 |
+| [acp-blood](https://github.com/phil65/acp-blood)   | Python     | Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients                        | 2026-12-23 |
 
 #### Recently worked on
 
-| Project                                            | Language   | What it is                                                                                                 | Updated    |
-| -------------------------------------------------- | ---------- | ---------------------------------------------------------------------------------------------------------- | ---------- |
-| [framesheet](https://github.com/phil65/framesheet) | TypeScript | Frame-accurate contact sheets and motion maps for animated SVG and HTML, for humans and AI agents          | 2026-12-26 |
-| [epregistry](https://github.com/phil65/epregistry) | Python     | Cached, generically typed registries for Python entry points, plus package/distribution name mapping       | 2026-12-26 |
-| [codexed](https://github.com/phil65/codexed)       | Python     | Async, typed Python client for the OpenAI Codex app-server JSON-RPC protocol                               | 2026-12-26 |
-| [anyenv](https://github.com/phil65/anyenv)         | Python     | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases)      | 2026-12-26 |
-| [agentpool](https://github.com/phil65/agentpool)   | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode | 2026-12-26 |
-| [formcad](https://github.com/phil65/formcad)       | TypeScript | WebAssembly + TypeScript B-Rep CAD engine powered by solidcore                                             | 2026-12-26 |
+| Project                                                  | Language | What it is                                                                                            | Updated    |
+| -------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------- | ---------- |
+| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk)   | Python   | Unofficial async Python client for the pi coding agent's RPC mode                                     | 2026-12-27 |
+| [copier-phil65](https://github.com/phil65/copier-phil65) | Jinja    | Copier template for my own projects                                                                   | 2026-12-27 |
+| [stdiorpc](https://github.com/phil65/stdiorpc)           | Python   | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python    | 2026-12-27 |
+| [anyenv](https://github.com/phil65/anyenv)               | Python   | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases) | 2026-12-27 |
+| [jinjarope](https://github.com/phil65/jinjarope)         | Python   | Jinja2 utilities, loaders & fsspec integration                                                        | 2026-12-27 |
+| [pyt3client](https://github.com/phil65/pyt3client)       | Python   | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                           | 2026-12-27 |
 
 #### Inside agentpool
 

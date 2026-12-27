@@ -16,6 +16,7 @@
     "searchly",
     "slashed",
     "sublime-search",
+    "tracestore",
     "upathtools",
     "yamling"
   ],
@@ -24,6 +25,7 @@
   ],
   "transitive": [
     "epregistry",
+    "oxmodel",
     "stdiorpc"
   ],
   "docs": [
@@ -52,6 +54,7 @@
       "searchly",
       "slashed",
       "sublime-search",
+      "tracestore",
       "upathtools",
       "yamling"
     ],
@@ -86,6 +89,9 @@
     ],
     "promptantic": [
       "schemez"
+    ],
+    "schemez": [
+      "oxmodel"
     ],
     "searchly": [
       "anyenv",
