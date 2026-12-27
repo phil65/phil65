@@ -36,7 +36,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2026-11-23T14:10:36Z",
-    "pushed_at": "2026-12-26T09:46:51Z",
+    "pushed_at": "2026-12-27T11:35:54Z",
     "archived": false
   },
   {
@@ -46,7 +46,7 @@
     "language": "Shell",
     "stars": 1,
     "created_at": "2026-12-23T09:34:20Z",
-    "pushed_at": "2026-12-26T22:02:17Z",
+    "pushed_at": "2026-12-27T08:51:42Z",
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     "language": "Python",
     "stars": 209,
     "created_at": "2024-12-05T12:50:17Z",
-    "pushed_at": "2026-12-27T08:29:22Z",
+    "pushed_at": "2026-12-27T11:38:55Z",
     "archived": false
   },
   {
@@ -96,7 +96,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T20:20:06Z",
-    "pushed_at": "2026-12-27T06:48:29Z",
+    "pushed_at": "2026-12-27T11:25:21Z",
     "archived": false
   },
   {
@@ -106,7 +106,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-12T19:55:21Z",
-    "pushed_at": "2026-12-26T11:02:14Z",
+    "pushed_at": "2026-12-27T11:35:54Z",
     "archived": false
   },
   {
@@ -126,7 +126,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T14:19:21Z",
-    "pushed_at": "2026-12-27T02:07:56Z",
+    "pushed_at": "2026-12-27T11:35:54Z",
     "archived": false
   },
   {
@@ -167,7 +167,7 @@
     "stars": 0,
     "created_at": "2015-04-22T23:22:12Z",
     "pushed_at": "2017-10-10T03:38:30Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "context.maps.browser.concerts",
@@ -187,7 +187,7 @@
     "stars": 0,
     "created_at": "2015-05-16T00:12:04Z",
     "pushed_at": "2017-11-01T23:25:27Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "contexter-gallery",
@@ -196,7 +196,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-17T00:41:12Z",
-    "pushed_at": "2026-12-27T08:14:06Z",
+    "pushed_at": "2026-12-27T11:25:21Z",
     "archived": false
   },
   {
@@ -206,7 +206,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-28T03:08:03Z",
-    "pushed_at": "2026-12-27T05:20:15Z",
+    "pushed_at": "2026-12-27T11:27:29Z",
     "archived": false
   },
   {
@@ -250,23 +250,13 @@
     "archived": false
   },
   {
-    "name": "datacook_sklearn_plugin",
-    "url": "https://github.com/phil65/datacook_sklearn_plugin",
-    "description": "",
-    "language": "",
-    "stars": 0,
-    "created_at": "2019-04-20T04:32:27Z",
-    "pushed_at": "2019-04-20T04:32:28Z",
-    "archived": false
-  },
-  {
     "name": "demoreel",
     "url": "https://github.com/phil65/demoreel",
     "description": "Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen",
     "language": "TypeScript",
     "stars": 3,
     "created_at": "2026-11-22T18:34:41Z",
-    "pushed_at": "2026-12-27T08:33:01Z",
+    "pushed_at": "2026-12-27T11:35:55Z",
     "archived": false
   },
   {
@@ -296,7 +286,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-02T20:27:58Z",
-    "pushed_at": "2026-12-26T12:04:52Z",
+    "pushed_at": "2026-12-27T09:43:31Z",
     "archived": false
   },
   {
@@ -336,7 +326,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T12:45:36Z",
-    "pushed_at": "2026-12-27T06:48:29Z",
+    "pushed_at": "2026-12-27T09:40:10Z",
     "archived": false
   },
   {
@@ -346,7 +336,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-26T23:36:11Z",
-    "pushed_at": "2026-12-27T04:44:49Z",
+    "pushed_at": "2026-12-27T12:14:26Z",
     "archived": false
   },
   {
@@ -356,7 +346,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-11-22T15:13:59Z",
-    "pushed_at": "2026-12-27T08:42:33Z",
+    "pushed_at": "2026-12-27T11:35:54Z",
     "archived": false
   },
   {
@@ -396,7 +386,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-06T20:43:05Z",
-    "pushed_at": "2026-12-27T08:18:39Z",
+    "pushed_at": "2026-12-27T11:31:09Z",
     "archived": false
   },
   {
@@ -416,7 +406,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T04:10:48Z",
-    "pushed_at": "2026-12-27T03:57:33Z",
+    "pushed_at": "2026-12-27T11:37:42Z",
     "archived": false
   },
   {
@@ -446,7 +436,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-07T02:12:32Z",
-    "pushed_at": "2026-12-26T20:57:18Z",
+    "pushed_at": "2026-12-27T11:35:54Z",
     "archived": false
   },
   {
@@ -536,7 +526,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-05-09T06:38:37Z",
-    "pushed_at": "2026-12-26T19:06:01Z",
+    "pushed_at": "2026-12-27T11:25:21Z",
     "archived": false
   },
   {
@@ -566,7 +556,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2023-07-14T22:20:02Z",
-    "pushed_at": "2026-12-27T08:00:29Z",
+    "pushed_at": "2026-12-27T11:26:41Z",
     "archived": false
   },
   {
@@ -576,7 +566,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-11-22T10:15:42Z",
-    "pushed_at": "2026-12-27T08:18:42Z",
+    "pushed_at": "2026-12-27T11:31:09Z",
     "archived": false
   },
   {
@@ -606,7 +596,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-23T07:29:34Z",
-    "pushed_at": "2026-12-27T08:35:56Z",
+    "pushed_at": "2026-12-27T09:11:55Z",
     "archived": false
   },
   {
@@ -647,7 +637,7 @@
     "stars": 1,
     "created_at": "2016-02-16T18:34:10Z",
     "pushed_at": "2018-03-13T13:53:31Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "plugin.image.xkcd",
@@ -657,7 +647,7 @@
     "stars": 2,
     "created_at": "2016-02-15T07:27:01Z",
     "pushed_at": "2018-03-13T14:33:19Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "plugin.program.autocompletion",
@@ -697,16 +687,6 @@
     "stars": 5,
     "created_at": "2024-12-09T23:13:29Z",
     "pushed_at": "2026-12-27T07:53:45Z",
-    "archived": false
-  },
-  {
-    "name": "prompts",
-    "url": "https://github.com/phil65/prompts",
-    "description": "Prompts",
-    "language": "",
-    "stars": 0,
-    "created_at": "2025-04-30T14:07:30Z",
-    "pushed_at": "2025-12-01T19:25:53Z",
     "archived": false
   },
   {
@@ -817,7 +797,7 @@
     "stars": 0,
     "created_at": "2016-05-19T22:55:11Z",
     "pushed_at": "2016-12-14T17:51:27Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.extendedinfo",
@@ -847,7 +827,7 @@
     "stars": 1,
     "created_at": "2014-09-16T00:23:50Z",
     "pushed_at": "2015-07-13T04:23:59Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.image.resource.select",
@@ -877,7 +857,7 @@
     "stars": 1,
     "created_at": "2014-08-24T04:05:25Z",
     "pushed_at": "2018-03-24T11:25:41Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.module.actionhandler",
@@ -897,7 +877,7 @@
     "stars": 4,
     "created_at": "2016-01-02T21:00:52Z",
     "pushed_at": "2022-11-22T15:40:31Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.module.kodi65",
@@ -907,7 +887,7 @@
     "stars": 1,
     "created_at": "2016-04-08T05:14:45Z",
     "pushed_at": "2018-03-29T12:41:40Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.module.t9.search",
@@ -917,7 +897,7 @@
     "stars": 0,
     "created_at": "2015-12-14T03:03:58Z",
     "pushed_at": "2018-03-13T00:36:01Z",
-    "archived": false
+    "archived": true
   },
   {
     "name": "script.nox.extras.downloader",
@@ -976,7 +956,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2025-03-20T02:57:12Z",
-    "pushed_at": "2026-12-27T07:47:36Z",
+    "pushed_at": "2026-12-27T11:54:09Z",
     "archived": false
   },
   {
@@ -996,7 +976,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-26T20:57:14Z",
+    "pushed_at": "2026-12-27T11:37:42Z",
     "archived": false
   },
   {
@@ -1056,7 +1036,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-03-02T17:12:46Z",
-    "pushed_at": "2026-12-27T08:41:17Z",
+    "pushed_at": "2026-12-27T11:25:21Z",
     "archived": false
   },
   {
@@ -1116,7 +1096,7 @@
     "language": "Rust",
     "stars": 0,
     "created_at": "2026-12-27T06:54:19Z",
-    "pushed_at": "2026-12-27T08:09:24Z",
+    "pushed_at": "2026-12-27T09:38:13Z",
     "archived": false
   },
   {
@@ -1136,7 +1116,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-02-15T19:00:16Z",
-    "pushed_at": "2026-12-27T08:08:44Z",
+    "pushed_at": "2026-12-27T12:11:36Z",
     "archived": false
   },
   {

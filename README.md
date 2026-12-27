@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                  | Language | What it is                                                                                            | Updated    |
-| -------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------- | ---------- |
-| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk)   | Python   | Unofficial async Python client for the pi coding agent's RPC mode                                     | 2026-12-27 |
-| [copier-phil65](https://github.com/phil65/copier-phil65) | Jinja    | Copier template for my own projects                                                                   | 2026-12-27 |
-| [stdiorpc](https://github.com/phil65/stdiorpc)           | Python   | Fast Rust-backed framed stdio (NDJSON & Content-Length) and zero-copy JSON-RPC 2.0 core for Python    | 2026-12-27 |
-| [anyenv](https://github.com/phil65/anyenv)               | Python   | Compatibility layer for basic operations across Python environments (Pyodide and Python pre-releases) | 2026-12-27 |
-| [jinjarope](https://github.com/phil65/jinjarope)         | Python   | Jinja2 utilities, loaders & fsspec integration                                                        | 2026-12-27 |
-| [pyt3client](https://github.com/phil65/pyt3client)       | Python   | Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI                           | 2026-12-27 |
+| Project                                                | Language   | What it is                                                                                                                        | Updated    |
+| ------------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [upathtools](https://github.com/phil65/upathtools)     | Python     | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib                            | 2026-12-27 |
+| [Searchly](https://github.com/phil65/Searchly)         | Python     | Unified async clients for web and news search APIs, built for AI agents                                                           | 2026-12-27 |
+| [agentpool](https://github.com/phil65/agentpool)       | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                        | 2026-12-27 |
+| [githarbor-rs](https://github.com/phil65/githarbor-rs) | Rust       | Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-27 |
+| [shlens](https://github.com/phil65/shlens)             | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)         | 2026-12-27 |
+| [demoreel](https://github.com/phil65/demoreel)         | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen                         | 2026-12-27 |
 
 #### Inside agentpool
 
