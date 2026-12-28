@@ -6,7 +6,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-19T01:28:14Z",
-    "pushed_at": "2026-12-27T08:43:07Z",
+    "pushed_at": "2026-12-28T14:38:10Z",
     "archived": false
   },
   {
@@ -16,7 +16,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-12-23T06:01:36Z",
-    "pushed_at": "2026-12-27T02:13:04Z",
+    "pushed_at": "2026-12-28T10:57:47Z",
     "archived": false
   },
   {
@@ -26,7 +26,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T15:25:08Z",
-    "pushed_at": "2026-12-27T08:10:57Z",
+    "pushed_at": "2026-12-28T14:38:39Z",
     "archived": false
   },
   {
@@ -36,7 +36,7 @@
     "language": "Python",
     "stars": 2,
     "created_at": "2026-11-23T14:10:36Z",
-    "pushed_at": "2026-12-27T11:35:54Z",
+    "pushed_at": "2026-12-28T10:57:50Z",
     "archived": false
   },
   {
@@ -46,7 +46,7 @@
     "language": "Shell",
     "stars": 1,
     "created_at": "2026-12-23T09:34:20Z",
-    "pushed_at": "2026-12-27T08:51:42Z",
+    "pushed_at": "2026-12-28T05:22:27Z",
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     "language": "Python",
     "stars": 209,
     "created_at": "2024-12-05T12:50:17Z",
-    "pushed_at": "2026-12-27T11:38:55Z",
+    "pushed_at": "2026-12-28T10:57:52Z",
     "archived": false
   },
   {
@@ -66,7 +66,7 @@
     "language": "Rust",
     "stars": 2,
     "created_at": "2026-11-28T02:00:23Z",
-    "pushed_at": "2026-12-27T02:55:10Z",
+    "pushed_at": "2026-12-28T14:48:19Z",
     "archived": false
   },
   {
@@ -106,7 +106,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-12T19:55:21Z",
-    "pushed_at": "2026-12-27T11:35:54Z",
+    "pushed_at": "2026-12-28T10:57:56Z",
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-03-15T02:01:52Z",
-    "pushed_at": "2026-12-26T08:47:09Z",
+    "pushed_at": "2026-12-28T05:24:30Z",
     "archived": false
   },
   {
@@ -193,20 +193,20 @@
     "name": "contexter-gallery",
     "url": "https://github.com/phil65/contexter-gallery",
     "description": "Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)",
-    "language": "TypeScript",
+    "language": "HTML",
     "stars": 0,
     "created_at": "2026-12-17T00:41:12Z",
-    "pushed_at": "2026-12-27T11:25:21Z",
+    "pushed_at": "2026-12-28T09:14:14Z",
     "archived": false
   },
   {
     "name": "contexter-skills",
     "url": "https://github.com/phil65/contexter-skills",
     "description": "Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG)",
-    "language": "Python",
+    "language": "HTML",
     "stars": 0,
     "created_at": "2026-11-28T03:08:03Z",
-    "pushed_at": "2026-12-27T11:27:29Z",
+    "pushed_at": "2026-12-28T14:33:27Z",
     "archived": false
   },
   {
@@ -216,7 +216,7 @@
     "language": "Jinja",
     "stars": 1,
     "created_at": "2024-11-04T08:54:22Z",
-    "pushed_at": "2026-12-27T08:43:16Z",
+    "pushed_at": "2026-12-28T05:22:33Z",
     "archived": false
   },
   {
@@ -246,7 +246,7 @@
     "language": "Python",
     "stars": 1,
     "created_at": "2026-11-26T15:05:42Z",
-    "pushed_at": "2026-12-27T08:11:08Z",
+    "pushed_at": "2026-12-28T10:43:32Z",
     "archived": false
   },
   {
@@ -276,7 +276,7 @@
     "language": "Python",
     "stars": 6,
     "created_at": "2025-03-08T14:11:47Z",
-    "pushed_at": "2026-12-27T08:04:38Z",
+    "pushed_at": "2026-12-28T10:57:58Z",
     "archived": false
   },
   {
@@ -286,7 +286,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-02T20:27:58Z",
-    "pushed_at": "2026-12-27T09:43:31Z",
+    "pushed_at": "2026-12-28T10:58:01Z",
     "archived": false
   },
   {
@@ -316,7 +316,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-12-11T07:45:40Z",
-    "pushed_at": "2026-12-27T08:27:28Z",
+    "pushed_at": "2026-12-28T10:58:04Z",
     "archived": false
   },
   {
@@ -326,7 +326,17 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-06T12:45:36Z",
-    "pushed_at": "2026-12-27T09:40:10Z",
+    "pushed_at": "2026-12-28T07:11:41Z",
+    "archived": false
+  },
+  {
+    "name": "formfolk",
+    "url": "https://github.com/phil65/formfolk",
+    "description": "People as data: a small text file becomes a 3D person that walks, looks and smiles",
+    "language": "TypeScript",
+    "stars": 0,
+    "created_at": "2026-12-28T07:58:54Z",
+    "pushed_at": "2026-12-28T12:10:48Z",
     "archived": false
   },
   {
@@ -336,7 +346,7 @@
     "language": "TypeScript",
     "stars": 1,
     "created_at": "2026-12-26T23:36:11Z",
-    "pushed_at": "2026-12-27T12:14:26Z",
+    "pushed_at": "2026-12-28T13:45:48Z",
     "archived": false
   },
   {
@@ -386,7 +396,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-06T20:43:05Z",
-    "pushed_at": "2026-12-27T11:31:09Z",
+    "pushed_at": "2026-12-28T06:10:00Z",
     "archived": false
   },
   {
@@ -406,7 +416,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-06T04:10:48Z",
-    "pushed_at": "2026-12-27T11:37:42Z",
+    "pushed_at": "2026-12-28T10:58:07Z",
     "archived": false
   },
   {
@@ -486,7 +496,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-12-23T07:42:54Z",
-    "pushed_at": "2026-12-27T08:22:09Z",
+    "pushed_at": "2026-12-28T05:22:27Z",
     "archived": false
   },
   {
@@ -526,7 +536,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2025-05-09T06:38:37Z",
-    "pushed_at": "2026-12-27T11:25:21Z",
+    "pushed_at": "2026-12-28T10:58:11Z",
     "archived": false
   },
   {
@@ -596,7 +606,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-23T07:29:34Z",
-    "pushed_at": "2026-12-27T09:11:55Z",
+    "pushed_at": "2026-12-28T10:58:14Z",
     "archived": false
   },
   {
@@ -626,7 +636,7 @@
     "language": "Python",
     "stars": 0,
     "created_at": "2026-11-30T14:13:16Z",
-    "pushed_at": "2026-12-27T08:43:20Z",
+    "pushed_at": "2026-12-28T10:58:30Z",
     "archived": false
   },
   {
@@ -676,7 +686,7 @@
     "language": "Python",
     "stars": 39,
     "created_at": "2019-03-24T18:10:21Z",
-    "pushed_at": "2026-12-27T08:02:29Z",
+    "pushed_at": "2026-12-28T09:09:45Z",
     "archived": false
   },
   {
@@ -710,16 +720,6 @@
     "archived": false
   },
   {
-    "name": "pyt3client",
-    "url": "https://github.com/phil65/pyt3client",
-    "description": "Thin, typed Python client for T3 Code environments (MCP), with the pyt3 CLI",
-    "language": "Python",
-    "stars": 1,
-    "created_at": "2026-11-22T05:36:48Z",
-    "pushed_at": "2026-12-27T08:43:12Z",
-    "archived": false
-  },
-  {
     "name": "Reflexions",
     "url": "https://github.com/phil65/Reflexions",
     "description": "Reflex widgets / helpers",
@@ -746,7 +746,7 @@
     "language": "TypeScript",
     "stars": 0,
     "created_at": "2026-12-12T23:45:26Z",
-    "pushed_at": "2026-12-27T08:30:59Z",
+    "pushed_at": "2026-12-28T07:35:20Z",
     "archived": false
   },
   {
@@ -976,7 +976,7 @@
     "language": "Rust",
     "stars": 1,
     "created_at": "2026-12-09T01:47:50Z",
-    "pushed_at": "2026-12-27T11:37:42Z",
+    "pushed_at": "2026-12-28T02:55:53Z",
     "archived": false
   },
   {
@@ -1050,6 +1050,26 @@
     "archived": false
   },
   {
+    "name": "t3client-blood",
+    "url": "https://github.com/phil65/t3client-blood",
+    "description": "Typed client for T3 Code environments, written in Blood (library and CLI)",
+    "language": "Python",
+    "stars": 0,
+    "created_at": "2026-12-28T03:40:31Z",
+    "pushed_at": "2026-12-28T06:42:16Z",
+    "archived": false
+  },
+  {
+    "name": "t3client-rs",
+    "url": "https://github.com/phil65/t3client-rs",
+    "description": "T3 Code environments from Rust and Python: typed async client (MCP and native RPC) and the pyt3 CLI",
+    "language": "Rust",
+    "stars": 1,
+    "created_at": "2026-11-22T05:36:48Z",
+    "pushed_at": "2026-12-28T06:42:13Z",
+    "archived": false
+  },
+  {
     "name": "textualicious",
     "url": "https://github.com/phil65/textualicious",
     "description": "Textual widgets and integrations",
@@ -1096,7 +1116,7 @@
     "language": "Rust",
     "stars": 0,
     "created_at": "2026-12-27T06:54:19Z",
-    "pushed_at": "2026-12-27T09:38:13Z",
+    "pushed_at": "2026-12-28T10:58:17Z",
     "archived": false
   },
   {
@@ -1116,7 +1136,7 @@
     "language": "Python",
     "stars": 4,
     "created_at": "2025-02-15T19:00:16Z",
-    "pushed_at": "2026-12-27T12:11:36Z",
+    "pushed_at": "2026-12-28T10:38:33Z",
     "archived": false
   },
   {

@@ -28,25 +28,25 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### New projects
 
-| Project                                            | Language   | What it is                                                                                                   | Created    |
-| -------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
-| [tracestore](https://github.com/phil65/tracestore) | Rust       | Fast readers for the conversations coding agents keep on disk: Claude Code, Zed (Rust core, Python)          | 2026-12-27 |
-| [formhouse](https://github.com/phil65/formhouse)   | TypeScript | Houses as data: rooms, roofs, stairs, furniture and cables, checked, built in three.js and changed by agents | 2026-12-26 |
-| [agentblood](https://github.com/phil65/agentblood) | Shell      | Desktop client for ACP agents, written in Blood                                                              | 2026-12-23 |
-| [mcp-blood](https://github.com/phil65/mcp-blood)   | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                      | 2026-12-23 |
-| [oxmodel](https://github.com/phil65/oxmodel)       | Rust       | Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)                                     | 2026-12-23 |
-| [acp-blood](https://github.com/phil65/acp-blood)   | Python     | Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients                        | 2026-12-23 |
+| Project                                                    | Language   | What it is                                                                                                   | Created    |
+| ---------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| [formfolk](https://github.com/phil65/formfolk)             | TypeScript | People as data: a small text file becomes a 3D person that walks, looks and smiles                           | 2026-12-28 |
+| [t3client-blood](https://github.com/phil65/t3client-blood) | Python     | Typed client for T3 Code environments, written in Blood (library and CLI)                                    | 2026-12-28 |
+| [tracestore](https://github.com/phil65/tracestore)         | Rust       | Fast readers for the conversations coding agents keep on disk: Claude Code, Zed (Rust core, Python)          | 2026-12-27 |
+| [formhouse](https://github.com/phil65/formhouse)           | TypeScript | Houses as data: rooms, roofs, stairs, furniture and cables, checked, built in three.js and changed by agents | 2026-12-26 |
+| [agentblood](https://github.com/phil65/agentblood)         | Shell      | Desktop client for ACP agents, written in Blood                                                              | 2026-12-23 |
+| [mcp-blood](https://github.com/phil65/mcp-blood)           | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                      | 2026-12-23 |
 
 #### Recently worked on
 
-| Project                                                | Language   | What it is                                                                                                                        | Updated    |
-| ------------------------------------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [upathtools](https://github.com/phil65/upathtools)     | Python     | Async helpers, typed base classes and many filesystem implementations for fsspec and universal-pathlib                            | 2026-12-27 |
-| [Searchly](https://github.com/phil65/Searchly)         | Python     | Unified async clients for web and news search APIs, built for AI agents                                                           | 2026-12-27 |
-| [agentpool](https://github.com/phil65/agentpool)       | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                        | 2026-12-27 |
-| [githarbor-rs](https://github.com/phil65/githarbor-rs) | Rust       | Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server | 2026-12-27 |
-| [shlens](https://github.com/phil65/shlens)             | Rust       | See what a shell command does before it runs: shell commands as a readable flow of operations (Rust + TS/Python bindings)         | 2026-12-27 |
-| [demoreel](https://github.com/phil65/demoreel)         | TypeScript | Scripted product demo videos: Playwright scenarios with automatic cursor and zoom, rendered by OpenScreen                         | 2026-12-27 |
+| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
+| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-28 |
+| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-28 |
+| [aclientp](https://github.com/phil65/aclientp)                 | Python     | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema                               | 2026-12-28 |
+| [contexter-skills](https://github.com/phil65/contexter-skills) | HTML       | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-28 |
+| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk)         | Python     | Unofficial async Python client for the pi coding agent's RPC mode                                                                | 2026-12-28 |
+| [oxmodel](https://github.com/phil65/oxmodel)                   | Rust       | Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)                                                         | 2026-12-28 |
 
 #### Inside agentpool
 
