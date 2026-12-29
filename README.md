@@ -30,23 +30,23 @@ the releases, sweeps, docs and reviews, and I steer.
 
 | Project                                                    | Language   | What it is                                                                                                   | Created    |
 | ---------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| [formshot](https://github.com/phil65/formshot)             | TypeScript | Pictures of 3D things from small text files, for agents: houses, people, any three.js page                   | 2026-12-28 |
+| [formmotion](https://github.com/phil65/formmotion)         | TypeScript | Graphics and clips as data, for agents: a small file becomes an animated SVG or a clip                       | 2026-12-28 |
 | [formfolk](https://github.com/phil65/formfolk)             | TypeScript | People as data: a small text file becomes a 3D person that walks, looks and smiles                           | 2026-12-28 |
 | [t3client-blood](https://github.com/phil65/t3client-blood) | Python     | Typed client for T3 Code environments, written in Blood (library and CLI)                                    | 2026-12-28 |
 | [tracestore](https://github.com/phil65/tracestore)         | Rust       | Fast readers for the conversations coding agents keep on disk: Claude Code, Zed (Rust core, Python)          | 2026-12-27 |
 | [formhouse](https://github.com/phil65/formhouse)           | TypeScript | Houses as data: rooms, roofs, stairs, furniture and cables, checked, built in three.js and changed by agents | 2026-12-26 |
-| [agentblood](https://github.com/phil65/agentblood)         | Shell      | Desktop client for ACP agents, written in Blood                                                              | 2026-12-23 |
-| [mcp-blood](https://github.com/phil65/mcp-blood)           | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                      | 2026-12-23 |
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-28 |
-| [acp-web](https://github.com/phil65/acp-web)                   | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-28 |
-| [aclientp](https://github.com/phil65/aclientp)                 | Python     | Agent Client Protocol (ACP) for Python: typed v1 and draft v2, checked against the upstream schema                               | 2026-12-28 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | HTML       | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-28 |
-| [pi-agent-sdk](https://github.com/phil65/pi-agent-sdk)         | Python     | Unofficial async Python client for the pi coding agent's RPC mode                                                                | 2026-12-28 |
-| [oxmodel](https://github.com/phil65/oxmodel)                   | Rust       | Pydantic v2 models from OpenAPI documents, fast (Rust core, Python, CLI)                                                         | 2026-12-28 |
+| Project                                                          | Language   | What it is                                                                                                                       | Updated    |
+| ---------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [contexter-skills](https://github.com/phil65/contexter-skills)   | TypeScript | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-29 |
+| [contexter-gallery](https://github.com/phil65/contexter-gallery) | HTML       | Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)                                            | 2026-12-29 |
+| [acp-web](https://github.com/phil65/acp-web)                     | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-29 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)           | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-29 |
+| [repodeck](https://github.com/phil65/repodeck)                   | TypeScript | Local-first multi-forge Git dashboard, dependency graph, upstream spec watchers, and outdated deps control plane                 | 2026-12-29 |
+| [exxec](https://github.com/phil65/exxec)                         | Python     | Unified async API to run code and commands locally, in Docker, over SSH, or in cloud sandboxes                                   | 2026-12-29 |
 
 #### Inside agentpool
 
