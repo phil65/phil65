@@ -39,14 +39,14 @@ the releases, sweeps, docs and reviews, and I steer.
 
 #### Recently worked on
 
-| Project                                                        | Language   | What it is                                                                                                                       | Updated    |
-| -------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| [agentpool](https://github.com/phil65/agentpool)               | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-30 |
-| [agentpool-rs](https://github.com/phil65/agentpool-rs)         | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-30 |
-| [contexter-skills](https://github.com/phil65/contexter-skills) | TypeScript | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-30 |
-| [agentblood](https://github.com/phil65/agentblood)             | Shell      | Desktop client for ACP agents, written in Blood                                                                                  | 2026-12-30 |
-| [mcp-blood](https://github.com/phil65/mcp-blood)               | Python     | Model Context Protocol (MCP) servers and clients for the Blood language                                                          | 2026-12-30 |
-| [acp-blood](https://github.com/phil65/acp-blood)               | Python     | Agent Client Protocol (ACP) for the Blood language: types, codecs, agents and clients                                            | 2026-12-30 |
+| Project                                                          | Language   | What it is                                                                                                                       | Updated    |
+| ---------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| [contexter-skills](https://github.com/phil65/contexter-skills)   | TypeScript | Official Agent Skills for Contexter workspaces (VFS, Mermaid diagrams, Excalidraw drawings, Marp slides, OpenSCAD 3D parts, SVG) | 2026-12-30 |
+| [contexter-gallery](https://github.com/phil65/contexter-gallery) | HTML       | Curated gallery of AI-generated Contexter documents (animations, CAD parts, and more)                                            | 2026-12-30 |
+| [agentpool-rs](https://github.com/phil65/agentpool-rs)           | Rust       | Native Rust desktop ACP v2 client built with Rune                                                                                | 2026-12-30 |
+| [agentpool](https://github.com/phil65/agentpool)                 | Python     | Unified hub for configuring and orchestrating AI agents in YAML, served over ACP, MCP, AG-UI, and OpenCode                       | 2026-12-30 |
+| [acp-web](https://github.com/phil65/acp-web)                     | TypeScript | Zero-dependency browser & web ACP client, in-browser BYOK-as-ACP agent shim, and local stdio-to-WebSocket ACP bridge             | 2026-12-30 |
+| [agentblood](https://github.com/phil65/agentblood)               | Shell      | Desktop client for ACP agents, written in Blood                                                                                  | 2026-12-30 |
 
 #### Inside agentpool
 
